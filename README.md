@@ -24,3 +24,16 @@ Ogni mese il giorno 7: scarica gli anni d'imposta nuovi e ricontrolla gli ultimi
 | `dati/addizionale_irpef/aliquote_sintesi.csv` | Una riga per comune e anno: aliquota minima e massima, progressiva sì/no, soglia di esenzione |
 
 Fonte: MEF - Dipartimento delle Finanze. Aggiornamento settimanale (workflow `addizionale_irpef.yml`): gli ultimi anni vengono ricontrollati a ogni esecuzione.
+
+## Entrate e spese dei comuni (SIOPE)
+
+Bilancio di cassa di ogni comune: quanto incassa (tributi, trasferimenti, entrate extratributarie) e quanto spende (spese correnti, investimenti in conto capitale, rimborso dei prestiti). Utile per valutare la solidità finanziaria del comune e quanto investe sul territorio.
+
+| File | Contenuto |
+|---|---|
+| `dati/siope/sintesi_comuni.csv` | Una riga per comune e anno: totali per titolo di entrata e di uscita (euro), mesi disponibili |
+| `dati/siope/entrate_<anno>.csv.gz`, `uscite_<anno>.csv.gz` | Dettaglio per codice gestionale (euro, somma dei mesi) dal 2017 |
+| `dati/siope/codici_gestionali.csv` | Descrizione dei codici gestionali |
+| `dati/siope/enti_comuni.csv` | Corrispondenza ente SIOPE - comune (codice Istat, codice fiscale) |
+
+Fonte: MEF - Ragioneria Generale dello Stato, banca dati SIOPE (Banca d'Italia), CC BY 4.0. Aggiornamento settimanale (workflow `siope.yml`); l'anno in corso e il precedente vengono ricontrollati.
