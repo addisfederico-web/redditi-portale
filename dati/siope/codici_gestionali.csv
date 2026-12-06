@@ -1,0 +1,2142 @@
+tipo,codice_gestionale,descrizione,comparto
+entrate,1100,Compartecipazione alla spesa per prestazioni sanitarie (ticket),VSN
+entrate,1101,ICI - IMU riscossa attraverso  ruoli,PRO
+entrate,1102,ICI - IMU riscossa attraverso altre forme,PRO
+entrate,1103,TASI riscossa attraverso ruoli,PRO
+entrate,1104,TASI riscossa attraverso altre forme,PRO
+entrate,1110,Imposta regionale sulle attivita produttive,SP8
+entrate,1111,Addizionale IRPEF,PRO
+entrate,1112,Tasse e contributi per altri corsi,SP7
+entrate,1120,Addizionale regionale all'imposta sul reddito delle persone fisiche,SP8
+entrate,1121,Compartecipazione IRPEF,PRO
+entrate,1130,Addizionale all'imposta di consumo sul gas metano,SP8
+entrate,1131,Addizionale sul consumo di energia elettrica,PRO
+entrate,1140,Tributo speciale per il deposito in discarica dei rifiuti solidi urbani,SP8
+entrate,1141,Imposta provinciale di trascrizione,PRO
+entrate,1150,Imposte sulle concessioni statali dei beni del demanio e del patrimonio indisponibile,SP8
+entrate,1151,Imposta sulle assicurazioni RC auto,PRO
+entrate,1160,Imposta regionale sulla benzina per autotrazione,SP8
+entrate,1161,Imposta sulla pubblicita riscossa attraverso i ruoli,PRO
+entrate,1162,Imposta sulla pubblicita riscossa attraverso altre forme,PRO
+entrate,1170,Altre imposte,SP8
+entrate,1171,Tributo ambientale provinciale riscosso attraverso i ruoli,PRO
+entrate,1172,Tributo ambientale provinciale riscosso attraverso altre forme,PRO
+entrate,1173,Quota pari al 5 per mille dell'IRE,PRO
+entrate,1174,Imposta sostitutiva su BOC-BOP,PRO
+entrate,1175,Imposta di soggiorno,PRO
+entrate,1176,Compartecipazione IVA,PRO
+entrate,1177,Compartecipazione all'addizionale regionale IRPEF,PRO
+entrate,1178,Compartecipazione alla tassa automobilistica regionale,PRO
+entrate,1179,Compartecipazione ad altri tributi regionali,PRO
+entrate,1180,Imposta di scopo,PRO
+entrate,1199,Altre imposte,PRO
+entrate,1200,Entrate da Regione e Province autonome per prestazioni sanitarie e sociosanitarie a rilevanza sanitaria,VSN
+entrate,1201,Tassa smaltimento rifiuti solidi urbani - TARES riscosse mediante ruoli,PRO
+entrate,1202,Tassa smaltimento rifiuti solidiurbani  - TARES riscosse attraverso altre forme,PRO
+entrate,1203,TARI riscossa mediante ruoli,PRO
+entrate,1204,TARI riscossa attraverso altre forme,PRO
+entrate,1210,Contratti/Convenzioni/Accordi programma: con il MIUR,SP7
+entrate,1211,Tassa occupazione spazi e aree pubbliche riscossa mediante ruoli,PRO
+entrate,1212,Tassa occupazione spazi e aree pubbliche riscossa attraverso altre forme,PRO
+entrate,1220,Contratti/Convenzioni/Accordi programma: con altri Ministeri,SP7
+entrate,1221,Tassa di concessione su atti,PRO
+entrate,1222,Altre tasse,PRO
+entrate,1230,Contratti/Convenzioni/Accordi programma: con Unione Europea,SP7
+entrate,1231,Trasferimenti correnti da Comuni,SP4
+entrate,1232,Trasferimenti correnti da Province,SP4
+entrate,1233,Trasferimenti correnti da Citta' Metropolitane,SP4
+entrate,1240,Contratti/Convenzioni/Accordi programma: con Organismi Pubblici Esteri o Internazionali,SP7
+entrate,1241,Trasferimenti correnti da Enti di previdenza,SP4
+entrate,1242,Trasferimenti correnti da Comunita' Montane,SP4
+entrate,1243,Trasferimenti correnti da Unioni di Comuni,SP4
+entrate,1244,Trasferimenti correnti da Aziende sanitarie,SP4
+entrate,1245,Trasferimenti correnti da Aziende ospedaliere,SP4
+entrate,1246,Trasferimenti correnti da Aziende ospedaliero-universitarie,SP4
+entrate,1247,Trasferimenti correnti da Istituti di ricovero e cura a carattere scientifico pubblici (IRCCS),SP4
+entrate,1248,Trasferimenti correnti da Istituti Zooprofilattici,SP4
+entrate,1249,Trasferimenti correnti da altri Enti di ricerca,SP4
+entrate,1250,Trasferimenti correnti da Camere di commercio,SP4
+entrate,1251,Trasferimenti correnti da Autorita' portuali,SP4
+entrate,1252,Trasferimenti correnti da Aziende di promozione turistica,SP4
+entrate,1253,Trasferimenti correnti da Universita',SP4
+entrate,1254,Trasferimenti correnti da Enti Parco Nazionali,SP4
+entrate,1255,Trasferimenti correnti da altri Enti Parco,SP6
+entrate,1257,Trasferimenti correnti da altre Pubbliche Amministrazioni centrali,SP6
+entrate,1260,Contratti/Convenzioni/Accordi programma: con Province,SP7
+entrate,1269,Trasferimenti correnti da altre Pubbliche Amministrazioni locali,SP6
+entrate,1270,Contratti/Convenzioni/Accordi programma: con Comuni,SP7
+entrate,1271,Trasferimenti correnti da Imprese pubbliche,SP6
+entrate,1272,Trasferimenti correnti da Imprese private,SP6
+entrate,1273,Trasferimenti correnti da Istituzioni sociali private,SP6
+entrate,1274,Trasferimenti correnti da Famiglie,SP6
+entrate,1280,Contratti/Convenzioni/Accordi programma: con Enti di ricerca,SP7
+entrate,1281,Trasferimenti correnti dall'Unione Europea,SP6
+entrate,1282,Contributi e trasferimenti correnti da altre istituzioni estere,SP6
+entrate,1283,Contributi e trasferimenti correnti da soggetti esteri privati,SP6
+entrate,1289,Trasferimenti correnti da altre Pubbliche Amministrazioni,SP4
+entrate,1290,Contratti/Convenzioni/Accordi programma: con altre Amministrazioni pubbliche,SP7
+entrate,1291,Trasferimenti correnti dall'Unione europea,SP4
+entrate,1292,Trasferimenti correnti da altri Organismi internazionali,SP4
+entrate,1293,Trasferimenti correnti da Imprese pubbliche,SP4
+entrate,1294,Trasferimenti correnti da Imprese private,SP4
+entrate,1295,Trasferimenti correnti da Istituzioni sociali private,SP4
+entrate,1296,Trasferimenti correnti da Famiglie,SP4
+entrate,1299,Contratti/Convenzioni/Accordi programma: con altri Soggetti,SP7
+entrate,1300,Interessi moratori per diritto annuale,SP5
+entrate,1301,Diritti sulle pubbliche affissioni,PRO
+entrate,1302,Entrate derivanti dalle concessioni edilizie,PRO
+entrate,1303,Fondo sperimentale statale di riequilibrio - Fondo di solidarieta comunale,PRO
+entrate,1304,Fondo sperimentale regionale di riequilibrio,PRO
+entrate,1305,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni nel campo dello sviluppo economico,SP3
+entrate,1306,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni in materia di viabilita e trasporti,SP3
+entrate,1307,"Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni nel campo turistico, sportivo e ricreativo",SP3
+entrate,1308,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni di polizia locale,SP3
+entrate,1309,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni riguardanti la gestione del territorio e la tutela ambientale,SP3
+entrate,1310,IVA a debito,SP4
+entrate,1318,Proventi derivanti da altre cessioni di beni,SP6
+entrate,1319,Proventi derivanti da altre prestazioni di servizi,SP6
+entrate,1320,Tariffe per l'erogazione di servizi agli studenti,SP7
+entrate,1321,Fitti attivi da terreni e giacimenti,SP4
+entrate,1322,Fitti attivi da fabbricati,SP4
+entrate,1323,Interessi attivi da Cassa Depositi e Prestiti,SP4
+entrate,1324,Interessi e premi su titoli a reddito fisso,SP4
+entrate,1325,Dividendi e altri proventi su titoli azionari e partecipazioni,SP4
+entrate,1326,"Altri interessi attivi su mutui, depositi e conti correnti",SP4
+entrate,1327,Altre entrate patrimoniali da beni materiali,SP4
+entrate,1328,Entrate patrimoniali da beni immateriali,SP4
+entrate,1329,Altre entrate patrimoniali da beni materiali,SP6
+entrate,1330,Entrate patrimoniali da beni immateriali,SP6
+entrate,1331,Rimborso spese personale comandato,SP4
+entrate,1332,Recuperi e rimborsi diversi,SP4
+entrate,1341,Indennita' di assicurazione,SP4
+entrate,1342,Altre entrate non classificabili in altre voci,SP4
+entrate,1351,Indennita' di assicurazione,SP6
+entrate,1352,Proventi da sponsorizzazioni da altre Amministrazioni pubbliche,SP6
+entrate,1353,Altri proventi da sponsorizzazioni,SP6
+entrate,1354,Altre entrate non classificabili in altre voci,SP6
+entrate,1399,Altri tributi speciali ed altre entrate tributarie proprie,PRO
+entrate,1400,Entrate per prestazioni sanitarie e sociosanitarie a rilevanza sanitaria ad altre Amministrazioni pubbliche,VSN
+entrate,1401,Trasferimenti correnti da Unione europea,SP3
+entrate,1402,Trasferimenti correnti da altre Istituzioni internazionali,SP3
+entrate,1403,Quota variabile del gettito Iva,REG
+entrate,1404,Monopoli,SP8
+entrate,1405,Imposta di bollo,SP8
+entrate,1406,Imposta di registro,SP8
+entrate,1407,Tasse di concessione governativa,SP8
+entrate,1408,Accisa sugli oli minerali,SP8
+entrate,1409,Imposta erariale sull'energia elettrica,SP8
+entrate,1410,Imposta di fabbricazione sugli spiriti,SP8
+entrate,1411,Fitti attivi da fabbricati,SP7
+entrate,1412,Fitti attivi da terreni,SP7
+entrate,1413,Ritenute su redditi di capitali,SP8
+entrate,1414,Imposte sul patrimonio,SP8
+entrate,1415,Altre imposte,SP8
+entrate,1416,IVA,SP8
+entrate,1420,Interessi attivi,SP7
+entrate,1431,Entrate patrimoniali da terreni,SP7
+entrate,1432,Entrate patrimoniali  da edifici,SP7
+entrate,1433,Entrate patrimoniali  da altri beni materiali,SP7
+entrate,1434,Entrate patrimoniali da beni immateriali,SP7
+entrate,1500,Entrate per prestazioni sanitarie erogate a soggetti privati,VSN
+entrate,1501,Trasferimenti correnti da province,SP3
+entrate,1502,Trasferimenti correnti da citta metropolitane,SP3
+entrate,1511,Trasferimenti correnti da comuni,SP3
+entrate,1512,Trasferimenti correnti da unioni di comuni,SP3
+entrate,1521,Trasferimenti correnti da Comunita montane,SP3
+entrate,1531,Trasferimenti correnti da aziende sanitarie,SP3
+entrate,1532,Trasferimenti correnti da aziende ospedaliere,SP3
+entrate,1533,Trasferimenti correnti da IRCCS,SP3
+entrate,1534,Trasferimenti correnti da policlinici universitari,SP3
+entrate,1535,Trasferimenti correnti da istituti zooprofilattici sperimentali,SP3
+entrate,1541,Trasferimenti correnti da aziende speciali,SP3
+entrate,1542,Trasferimenti correnti da altre imprese di pubblici servizi,SP3
+entrate,1551,Trasferimenti correnti da Enti di previdenza,SP3
+entrate,1552,Trasferimenti correnti da Enti di ricerca,SP3
+entrate,1553,Trasferimenti correnti da Camere di commercio,SP3
+entrate,1554,Trasferimenti correnti da Autorita portuali,SP3
+entrate,1555,Trasferimenti correnti da Aziende di promozione turistica,SP3
+entrate,1556,Trasferimenti correnti da Universita,SP3
+entrate,1557,Trasferimenti correnti da Enti Parco Nazionali,SP3
+entrate,1558,Trasferimenti correnti da ARPA,SP3
+entrate,1559,Trasferimenti correnti da Consorzi,SP3
+entrate,1599,Trasferimenti correnti da altri enti del settore pubblico,SP3
+entrate,1600,Entrate per prestazioni sanitarie erogate in regime di intramoenia,VSN
+entrate,1650,ENTRATE DERIVANTI DALLA VENDITA DI BENI DI CONSUMO,VSN
+entrate,1700,Entrate per prestazioni non sanitarie,VSN
+entrate,1800,Entrate per prestazioni di servizi derivanti da sopravvenienze attive,VSN
+entrate,2101,Trasferimenti correnti dallo Stato con vincolo di destinazione per calamita naturali,PRO
+entrate,2102,Altri trasferimenti correnti dallo Stato,PRO
+entrate,2103,Quota di tributi statali attribuita ai Comuni a titolo di partecipazione all'attivita' di accertamento dei tributi,PRO
+entrate,2104,Contributo per gli interventi dei comuni e delle province ex sviluppo investimenti,PRO
+entrate,2105,Altri contributi e trasferimenti correnti da Regione e Prov. Autonoma,VSN
+entrate,2106,Contributi e trasferimenti correnti da province,VSN
+entrate,2107,Contributi e trasferimenti correnti da citta' metropolitane,VSN
+entrate,2108,Contributi e trasferimenti correnti da comuni,VSN
+entrate,2109,Contributi e trasferimenti correnti da unioni di comuni,VSN
+entrate,2110,Contributi e trasferimenti correnti da comunita' montane,VSN
+entrate,2111,Contributi e trasferimenti correnti da aziende sanitarie,VSN
+entrate,2112,Contributi e trasferimenti correnti da aziende ospedaliere,VSN
+entrate,2113,Contributi e trasferimenti correnti da IRCCS pubblici - Fondazioni IRCCS,VSN
+entrate,2114,Contributi e trasferimenti correnti dagli Istituti Zooprofilattici sperimentali,VSN
+entrate,2115,Contributi e trasferimenti correnti da Policlinici universitari,VSN
+entrate,2116,Contributi e trasferimenti correnti da Enti di previdenza,VSN
+entrate,2117,Contributi e trasferimenti correnti da Enti di ricerca,VSN
+entrate,2118,Contributi e trasferimenti correnti da Camere di commercio,VSN
+entrate,2119,Contributi e trasferimenti correnti da Autorita' portuali,VSN
+entrate,2120,Contributi e trasferimenti correnti da Aziende di promozione turistica,VSN
+entrate,2121,Contributi e trasferimenti correnti da Universita',VSN
+entrate,2122,Contributi e trasferimenti correnti da Enti Parco Nazionali,VSN
+entrate,2123,Contributi e trasferimenti correnti da ARPA,VSN
+entrate,2124,"Proventi da trasporti funebri, pompe funebri, illuminazione votiva",SP3
+entrate,2125,Proventi da trasporto carni macellate,SP3
+entrate,2126,Proventi da trasporto scolastico,SP3
+entrate,2127,Proventi da strutture residenziali per anziani,SP3
+entrate,2128,Proventi dall'uso di locali adibiti stabilmente ed esclusivamente a riunioni non istituzionali,SP3
+entrate,2129,Proventi da bagni pubblici,SP3
+entrate,2130,Proventi da parcheggi custoditi e parchimetri,SP3
+entrate,2131,Proventi di servizi produttivi,SP3
+entrate,2132,"Sanzioni amministrative, ammende, oblazioni",SP3
+entrate,2133,Tariffa d'igiene ambientale,SP3
+entrate,2134,Trasferimenti correnti da Comuni,SP8
+entrate,2135,Trasferimenti correnti da Unioni di Comuni,SP8
+entrate,2136,Trasferimenti correnti da Comunita montane,SP8
+entrate,2137,Trasferimenti correnti da Aziende sanitarie,SP8
+entrate,2138,Alienazione di altre partecipazioni nazionali,SP4
+entrate,2139,Alienazione di partecipazioni estere,SP4
+entrate,2140,Trasferimenti correnti da Enti di ricerca delle Amministrazioni locali,SP8
+entrate,2141,Riscossioni crediti da Regioni e Province autonome,SP4
+entrate,2142,Riscossioni crediti da Province,SP4
+entrate,2143,Riscossioni crediti da Citta' metropolitane,SP4
+entrate,2144,Riscossioni crediti da Comuni,SP4
+entrate,2145,Riscossioni crediti da Unioni di Comuni,SP4
+entrate,2146,Riscossioni crediti da Comunita' montane,SP4
+entrate,2147,Riscossioni crediti da Aziende sanitarie,SP4
+entrate,2148,Riscossioni crediti da Aziende ospedaliere,SP4
+entrate,2149,Altri proventi dei servizi pubblici,SP3
+entrate,2150,Riscossioni crediti da Istituti zooprofilattici sperimentali,SP4
+entrate,2151,Riscossioni crediti da Istituti di ricovero e cura a carattere scientifico publici (IRCCS),SP4
+entrate,2152,Riscossioni crediti da altri enti di ricerca,SP4
+entrate,2153,Riscossioni crediti da altri enti di ricerca locali,SP6
+entrate,2154,Riscossioni crediti da altre Amministrazioni pubbliche centrali,SP6
+entrate,2155,Riscossioni crediti da altre Amministrazioni pubbliche locali,SP6
+entrate,2156,Riscossioni crediti da imprese pubbliche,SP6
+entrate,2157,Versamento da compagnia assicuratrice per la liquidazione del TFR,SP6
+entrate,2189,Riscossioni crediti da altre Amministrazioni pubbliche,SP4
+entrate,2191,Riscossioni crediti da Imprese pubbliche,SP4
+entrate,2192,Riscossioni crediti da Imprese private,SP4
+entrate,2197,Riscossioni crediti da Istituzioni sociali private,SP6
+entrate,2198,Riscossioni crediti da Famiglie,SP6
+entrate,2199,Contributi e trasferimenti correnti da altre Amministrazioni pubbliche,VSN
+entrate,2201,Trasferimenti correnti dalla Regione con vincolo di destinazione per calamita naturali,PRO
+entrate,2202,Altri trasferimenti correnti dalla Regione,PRO
+entrate,2203,Contributi e trasferimenti correnti da Famiglie,VSN
+entrate,2204,Donazioni da famiglie,VSN
+entrate,2205,Contributi e trasferimenti correnti da Istituzioni sociali senza fine di lucro,VSN
+entrate,2206,Donazioni da istituzioni sociali senza fine di lucro,VSN
+entrate,2209,"Tassa Regionale per il diritto allo studio gestita in proprio dall'Ateneo, attribuita da specifiche norme all'Universita'",SP7
+entrate,2210,Entrate eventuali non classificabili in altre voci,SP7
+entrate,2211,Trasferimenti di capitale dallo Stato a destinazione specifica,SP4
+entrate,2212,Trasferimenti di capitale dallo Stato senza vincolo di destinazione,SP4
+entrate,2213,Trasferimenti correnti da soggetti esteri privati,SP8
+entrate,2221,Altri proventi da terreni e giacimenti,SP3
+entrate,2222,Altri proventi da edifici,SP3
+entrate,2223,Altri proventi da altri beni materiali,SP3
+entrate,2224,Altri proventi da beni immateriali,SP3
+entrate,2225,Proventi dalla vendita di piante di modico valore,SP3
+entrate,2231,Trasferimenti di capitale da Comuni,SP4
+entrate,2232,Trasferimenti di capitale da Province,SP4
+entrate,2233,Trasferimenti di capitale da Citta' Metropolitane,SP4
+entrate,2241,Trasferimenti di capitale da Enti di previdenza,SP4
+entrate,2242,Trasferimenti di capitale da Comunita' montane,SP4
+entrate,2243,Trasferimenti di capitale da Unioni di Comuni,SP4
+entrate,2244,Trasferimenti di capitale da Aziende sanitarie,SP4
+entrate,2245,Trasferimenti di capitale da Aziende ospedaliere,SP4
+entrate,2246,Trasferimenti di capitale da Aziende ospedaliero-universitarie,SP4
+entrate,2247,Trasferimenti di capitale da Istituti di ricovero e cura a carattere scientifico pubblici (IRCCS),SP4
+entrate,2248,Trasferimenti di capitale da Istituti Zooprofilattici,SP4
+entrate,2249,Trasferimenti di capitale da altri Enti di ricerca,SP4
+entrate,2250,Trasferimenti di capitale da Camere di commercio,SP4
+entrate,2251,Trasferimenti di capitale da Autorita' portuali,SP4
+entrate,2252,Trasferimenti di capitale da Aziende di promozione turistica,SP4
+entrate,2253,Trasferimenti di capitale da Universita',SP4
+entrate,2254,Trasferimenti di capitale da Enti Parco Nazionali,SP4
+entrate,2255,Trasferimenti di capitale da altri Enti Parco,SP6
+entrate,2288,Trasferimenti di capitale da altre Pubbliche Amministrazioni centrali,SP6
+entrate,2289,Trasferimenti di capitale da altre Pubbliche Amministrazioni,SP4
+entrate,2291,Trasferimenti di capitale dall'Unione europea,SP4
+entrate,2292,Trasferimenti di capitale da altri Organismi internazionali,SP4
+entrate,2293,Trasferimenti di capitale da Imprese pubbliche,SP4
+entrate,2294,Trasferimenti di capitale da Imprese private,SP4
+entrate,2295,Trasferimenti di capitale da Istituzioni sociali private,SP4
+entrate,2296,Trasferimenti di capitale da Famiglie,SP4
+entrate,2299,Altri proventi derivanti dalla prestazione di servizi,SP5
+entrate,2301,"Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni di amministrazione, gestione e controllo",PRO
+entrate,2302,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni in materia di istruzione pubblica,PRO
+entrate,2303,Trasferimenti correnti dalla Regione/provincia autonoma  per funzioni in materia cultura e beni culturali,PRO
+entrate,2304,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni in materia sociale,PRO
+entrate,2305,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni nel campo dello sviluppo economico,PRO
+entrate,2306,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni in materia di viabilita e trasporti,PRO
+entrate,2307,"Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni nel campo turistico, sportivo e ricreativo",PRO
+entrate,2308,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni di polizia locale,PRO
+entrate,2309,Trasferimenti correnti dalla Regione/Provincia autonoma per funzioni riguardanti la gestione del territorio e la tutela ambientale,PRO
+entrate,2311,Interessi da enti del settore pubblico per finanziamenti a breve termine,SP3
+entrate,2312,Interessi da enti del settore pubblico per finanziamenti a medio-lungo termine,SP3
+entrate,2313,Interessi da enti del settore pubblico per anticipazioni,SP3
+entrate,2314,Interessi da enti del settore pubblico per depositi,SP3
+entrate,2315,Interessi moratori da enti del settore pubblico,SP3
+entrate,2316,Mutui e prestiti da altri - in euro,SP4
+entrate,2317,Mutui e prestiti da altri - in altre valute,SP4
+entrate,2321,Interessi da altri soggetti per finanziamenti a breve termine,SP3
+entrate,2322,Interessi da altri soggetti per finanziamenti a medio-lungo termine,SP3
+entrate,2323,Interessi da altri soggetti per anticipazioni,SP3
+entrate,2324,Interessi da altri soggetti per depositi,SP3
+entrate,2325,Interessi da operazioni in derivati,SP3
+entrate,2326,Interessi moratori da altri soggetti,MON
+entrate,2327,Interessi moratori da imprese,SP3
+entrate,2328,"Interessi attivi su prestiti a famiglie, inclusi gli interessi di mora",SP3
+entrate,2329,"Interessi attivi su prestiti a istituzioni sociali private, inclusi gli interessi di mora",SP3
+entrate,2331,Emissione di titoli obbligazionari in euro,SP4
+entrate,2332,Emissione di titoli obbligazionari in altre valute,SP4
+entrate,2399,Trasferimenti correnti dalla Regione/Provincia autonoma per altre funzioni delegate,PRO
+entrate,2400,"Utili netti delle aziende speciali e partecipate, dividendi di societa'",SP3
+entrate,2401,Trasferimenti correnti da Unione europea,PRO
+entrate,2402,Trasferimenti correnti da altre istituzioni internazionali,PRO
+entrate,2501,Trasferimenti correnti da province,PRO
+entrate,2502,Trasferimenti correnti da citta' metropolitane,PRO
+entrate,2511,Trasferimenti correnti da comuni,PRO
+entrate,2512,Trasferimenti correnti da unioni di comuni,PRO
+entrate,2513,Proventi diversi da imprese,SP3
+entrate,2514,Rimborsi riscossi dallo Stato,MON
+entrate,2516,Recuperi vari,SP3
+entrate,2517,Ricavi dalla vendita di materiale divulgativo e promozionale riguardante i parchi,SP3
+entrate,2518,Proventi diversi da famiglie,MON
+entrate,2519,Proventi diversi da istituzioni sociali private,MON
+entrate,2521,Trasferimenti correnti da comunita montane,PRO
+entrate,2531,Trasferimenti correnti da aziende sanitarie,PRO
+entrate,2532,Trasferimenti correnti da aziende ospedaliere,PRO
+entrate,2533,Trasferimenti correnti da IRCSS,PRO
+entrate,2534,Trasferimenti correnti da policlinici universitari,PRO
+entrate,2535,Trasferimenti correnti da istituti zooprofilattici sperimentali,PRO
+entrate,2541,Trasferimenti correnti da aziende speciali,PRO
+entrate,2542,Trasferimenti correnti da altre imprese di pubblici servizi,PRO
+entrate,2551,Trasferimenti correnti da Enti di previdenza,PRO
+entrate,2552,Trasferimenti correnti da Enti di ricerca,PRO
+entrate,2553,Trasferimenti correnti da Camere di commercio,PRO
+entrate,2554,Trasferimenti correnti da Autorita portuali,PRO
+entrate,2555,Trasferimenti correnti da Aziende di promozione turistica,PRO
+entrate,2556,Trasferimenti correnti da Universita,PRO
+entrate,2557,Trasferimenti correnti da Enti Parco Nazionali,PRO
+entrate,2558,Trasferimenti correnti da ARPA,PRO
+entrate,2559,Trasferimenti correnti da Consorzi,PRO
+entrate,2599,Trasferimenti correnti da altri enti del settore pubblico,PRO
+entrate,3101,Diritti di segreteria e rogito,PRO
+entrate,3102,Diritti di istruttoria,PRO
+entrate,3103,Altri diritti,PRO
+entrate,3104,Restituzione fondi economali,VSN
+entrate,3105,Riscossioni IVA,VSN
+entrate,3106,"Altri concorsi, recuperi e rimborsi",VSN
+entrate,3107,Contributi e trasferimenti correnti da province,SP5
+entrate,3108,Contributi e trasferimenti correnti da citta' metropolitane,SP5
+entrate,3109,Contributi e trasferimenti correnti da comuni,SP5
+entrate,3110,Contributi e trasferimenti correnti da unioni di comuni,SP5
+entrate,3111,Proventi da alberghi,PRO
+entrate,3112,Proventi da asili nido,PRO
+entrate,3113,"Proventi da convitti, colonie, ostelli, stabilimenti termali",PRO
+entrate,3114,Proventi da corsi extrascolastici,PRO
+entrate,3115,Proventi da giardini zoologici,PRO
+entrate,3116,Proventi da impianti sportivi,PRO
+entrate,3117,Proventi da mattatoi,PRO
+entrate,3118,Proventi da mense,PRO
+entrate,3119,Proventi da mercati e fiere,PRO
+entrate,3120,Proventi da pesa pubblica,PRO
+entrate,3121,Proventi da servizi turistici,PRO
+entrate,3122,Proventi da spurgo pozzi neri,PRO
+entrate,3123,"Proventi da teatri, musei, spettacoli, mostre, parchi",PRO
+entrate,3124,"Proventi da trasporti funebri, pompe funebri, illuminazione votiva",PRO
+entrate,3125,Proventi da trasporto carni macellate,PRO
+entrate,3126,Proventi da trasporto scolastico,PRO
+entrate,3127,Proventi da strutture residenziali per anziani,PRO
+entrate,3128,Proventi dall'uso di locali adibiti stabilmente ed esclusivamente a riunioni non istituzionali,PRO
+entrate,3129,Proventi da bagni pubblici,PRO
+entrate,3130,Proventi da parcheggi custoditi e parchimetri,PRO
+entrate,3131,Proventi di servizi produttivi,PRO
+entrate,3132,"Sanzioni amministrative, ammende, oblazioni",PRO
+entrate,3133,Tariffa d'igiene ambientale,PRO
+entrate,3134,"Tariffa corrispettiva per lo smaltimento rifiuti di cui alla L. 147/2013, art. 1, comma 668",PRO
+entrate,3141,Altri redditi di capitale da Amministrazioni pubbliche,SP8
+entrate,3142,Altri redditi di capitale da altri soggetti,SP8
+entrate,3149,Altri proventi dei servizi pubblici,PRO
+entrate,3199,Contributi e trasferimenti correnti da altre Amministrazioni pubbliche locali,SP5
+entrate,3201,Fitti attivi da terreni e giacimenti,PRO
+entrate,3202,Fitti attivi da fabbricati,PRO
+entrate,3203,Proventi finanziari,VSN
+entrate,3204,Altri proventi,VSN
+entrate,3205,Contributi e trasferimenti correnti da Imprese,SP5
+entrate,3210,Canoni per concessioni spazi e aree pubbliche,PRO
+entrate,3211,Canoni per concessioni cimiteriali,PRO
+entrate,3212,Trasferimenti correnti da Regioni e Province autonome,SP7
+entrate,3213,Trasferimenti correnti da Province,SP7
+entrate,3214,Trasferimenti correnti da Citta metropolitane,SP7
+entrate,3215,Trasferimenti correnti da Comuni,SP7
+entrate,3216,Trasferimenti correnti da Comunita montane,SP7
+entrate,3217,Trasferimenti correnti da Unioni di Comuni,SP7
+entrate,3218,Trasferimenti correnti da Aziende sanitarie,SP7
+entrate,3219,Trasferimenti correnti da Aziende ospedaliere,SP7
+entrate,3220,Trasferimenti correnti da Istituti di ricovero e cura a carattere scientifico pubblici,SP7
+entrate,3221,Altri proventi da terreni e giacimenti,PRO
+entrate,3222,Altri proventi da edifici,PRO
+entrate,3223,Altri proventi da altri beni materiali,PRO
+entrate,3224,Altri proventi da beni immateriali,PRO
+entrate,3225,Proventi dalla vendita di piante di modico valore,PRO
+entrate,3226,Trasferimenti correnti da altre Universita,SP7
+entrate,3227,Trasferimenti correnti da Enti Parco Nazionali,SP7
+entrate,3230,Trasferimenti correnti da altre Pubbliche Amministrazioni,SP7
+entrate,3231,Indennizzi di assicurazione,SP8
+entrate,3232,Fondi incentivanti il personale (legge Merloni),SP8
+entrate,3233,Contributi  correnti da famiglie,SP7
+entrate,3234,Contributi  correnti da istituzioni sociali private,SP7
+entrate,3235,Trasferimenti correnti da imprese pubbliche,SP7
+entrate,3236,Trasferimenti correnti da imprese private,SP7
+entrate,3237,Trasferimenti correnti da Aziende ospedaliere universitarie,SP7
+entrate,3238,Trasferimenti correnti da Istituti zooprofilattici sperimentali,SP7
+entrate,3240,Altre entrate correnti,SP8
+entrate,3301,Interessi da Cassa Depositi e Prestiti,PRO
+entrate,3302,Trasferimenti di capitale dalla Regione/Provincia autonoma con vincolo di destinazione per calamita naturali,SP3
+entrate,3303,Altri trasferimenti di capitale con vincolo di destinazione,SP3
+entrate,3310,Trasferimenti per investimenti da Stato - Edilizia Universitaria,SP7
+entrate,3311,Interessi da enti del settore pubblico per finanziamenti a breve  termine,PRO
+entrate,3312,Interessi da enti del settore pubblico per finanziamenti a medio-lungo termine,PRO
+entrate,3313,Interessi da enti del settore pubblico per anticipazioni,PRO
+entrate,3314,Interessi da enti del settore pubblico per depositi,PRO
+entrate,3315,Interessi moratori da enti del settore pubblico,PRO
+entrate,3320,Trasferimenti per investimenti da Stato - Finanziamenti per la ricerca dal Ministero dell'Universita' e della ricerca,SP7
+entrate,3321,Interessi da altri soggetti per finanziamenti a breve termine,PRO
+entrate,3322,Interessi da altri soggetti per finanziamenti a medio-lungo termine,PRO
+entrate,3323,Interessi da altri soggetti per anticipazioni,PRO
+entrate,3324,Interessi da altri soggetti per depositi,PRO
+entrate,3325,Interessi da operazioni in derivati,PRO
+entrate,3326,Interessi moratori da altri soggetti,PRO
+entrate,3327,Interessi moratori da imprese,PRO
+entrate,3328,"Interessi attivi su prestiti a famiglie, inclusi gli interessi di mora",PRO
+entrate,3329,"Interessi attivi su prestiti a istituzioni sociali private, inclusi gli interessi di mora",PRO
+entrate,3330,Trasferimenti per investimenti da Stato - Finanziamenti di altri Ministeri per Ricerca Scientifica,SP7
+entrate,3340,Trasferimenti per investimenti da Stato - Altri contributi statali in conto capitale,SP7
+entrate,3400,"Utili netti delle aziende speciali e partecipate , dividendi di societa'",PRO
+entrate,3401,Trasferimenti di capitale da province,SP3
+entrate,3402,Trasferimenti di capitale da citta metropolitane,SP3
+entrate,3410,Trasferimenti per investimenti da parte dell'Unione Europea,SP7
+entrate,3411,Trasferimenti di capitale da comuni,SP3
+entrate,3412,Trasferimenti di capitale da unioni di comuni,SP3
+entrate,3413,Trasferimenti per investimenti da Province,SP7
+entrate,3414,Trasferimenti per investimenti da Citta metropolitane,SP7
+entrate,3415,Trasferimenti per investimenti da Comuni,SP7
+entrate,3416,Trasferimenti per investimenti da Comunita montane,SP7
+entrate,3417,Trasferimenti per investimenti da Unioni di Comuni,SP7
+entrate,3418,Trasferimenti per investimenti da Aziende sanitarie,SP7
+entrate,3419,Trasferimenti per investimenti da Aziende ospedaliere,SP7
+entrate,3420,Trasferimenti di capitale da Comunita montane,SP3
+entrate,3421,Trasferimenti per investimenti da Enti di previdenza,SP7
+entrate,3422,Trasferimenti per investimenti da Enti di ricerca,SP7
+entrate,3423,Trasferimenti per investimenti da Camere di commercio,SP7
+entrate,3424,Trasferimenti per investimenti da Autorita portuali,SP7
+entrate,3425,Trasferimenti per investimenti da  Aziende di promozione turistica,SP7
+entrate,3426,Trasferimenti per investimenti da altre Universita,SP7
+entrate,3427,Trasferimenti per investimenti da Enti Parco Nazionali,SP7
+entrate,3430,Trasferimenti per investimenti da altre Amministrazioni pubbliche,SP7
+entrate,3431,Trasferimenti di capitale da aziende sanitarie,SP3
+entrate,3432,Trasferimenti di capitale da aziende ospedaliere,SP3
+entrate,3433,Trasferimenti di capitale da IRCCS pubblici,SP3
+entrate,3434,Trasferimenti di capitale da policlinici universitari,SP3
+entrate,3435,Trasferimenti di capitale dagli Istituti zooprofilattici sperimentali,SP3
+entrate,3436,Contributi e trasferimenti per investimenti da Istituti zooprofilattici sperimentali,SP7
+entrate,3441,Trasferimenti di capitale da aziende speciali,SP3
+entrate,3442,Trasferimenti di capitale da altre imprese di pubblici servizi,SP3
+entrate,3451,Trasferimenti di capitale da Unione europea,SP3
+entrate,3452,Trasferimenti di capitale da altri,SP3
+entrate,3461,Trasferimenti di capitale da Enti di previdenza,SP3
+entrate,3462,Trasferimenti di capitale da Organi costituzionali,SP3
+entrate,3463,Trasferimenti di capitale da Enti di ricerca,SP3
+entrate,3464,Trasferimenti di capitale da Camere di commercio,SP3
+entrate,3465,Trasferimenti di capitale da Autorita portuali,SP3
+entrate,3466,Trasferimenti di capitale da  Aziende di promozione turistica,SP3
+entrate,3467,Trasferimenti di capitale da Universita,SP3
+entrate,3468,Trasferimenti di capitale da Enti Parco Nazionali,SP3
+entrate,3469,Trasferimenti di capitale da ARPA,SP3
+entrate,3470,Trasferimenti di capitale da Consorzi,SP3
+entrate,3499,Trasferimenti di capitale da altri enti del settore pubblico,SP3
+entrate,3500,Trasferimenti interni correnti,SP7
+entrate,3501,Canoni da enti del settore pubblico,PRO
+entrate,3502,Canoni da imprese e da soggetti privati,PRO
+entrate,3511,Rimborsi spese per personale comandato,PRO
+entrate,3512,Proventi diversi da enti del settore pubblico,PRO
+entrate,3513,Proventi diversi da imprese,PRO
+entrate,3514,Rimborsi riscossi dallo Stato,PRO
+entrate,3515,Rimborsi spese elettorali,PRO
+entrate,3516,Recuperi vari,PRO
+entrate,3517,Ricavi dalla vendita di materiale divulgativo e promozionale riguardante i parchi,PRO
+entrate,3518,Proventi diversi da famiglie,PRO
+entrate,3519,Proventi diversi da istituzioni sociali private,PRO
+entrate,3600,Trasferimenti interni per investimenti,SP7
+entrate,3601,Riscossione di crediti da province,SP3
+entrate,3602,Riscossione di crediti da citta metropolitane,SP3
+entrate,3611,Riscossione di crediti da comuni,SP3
+entrate,3612,Riscossione di crediti da unioni di comuni,SP3
+entrate,3620,Riscossione di crediti da Comunita montane,SP3
+entrate,3631,Riscossione di crediti da aziende sanitarie,SP3
+entrate,3632,Riscossione di crediti da aziende ospedaliere,SP3
+entrate,3633,Riscossione di crediti da IRCCS pubblici,SP3
+entrate,3634,Riscossione di crediti dai policlinici universitari,SP3
+entrate,3635,Riscossione di crediti dagli Istituti zooprofilattici sperimentali,SP3
+entrate,3641,Riscossione di crediti da aziende speciali,SP3
+entrate,3642,Riscossione di crediti da altre imprese di pubblici servizi,SP3
+entrate,3651,Riscossione di crediti da altri enti del settore pubblico,SP3
+entrate,3661,Prelievi da conti bancari di deposito,SP3
+entrate,3671,Riscossioni di crediti da imprese pubbliche,SP3
+entrate,3672,Riscossioni di crediti da imprese private,MON
+entrate,3681,Riscossione di crediti da famiglie,SP3
+entrate,3682,Riscossione di crediti da Istituzioni sociali private,SP3
+entrate,4101,Alienazione di terreni e giacimenti,PRO
+entrate,4102,Alienazione di fabbricati residenziali,PRO
+entrate,4103,Alienazione di fabbricati non residenziali,PRO
+entrate,4104,Altre alienazioni di beni immobili,PRO
+entrate,4105,Proventi da aree cimiteriali in diritto di superficie,PRO
+entrate,4106,Alienazione di potenziali edificatori e di diritti di superficie,PRO
+entrate,4111,"Alienazione di beni mobili, macchine e attrezzature",PRO
+entrate,4112,Alienazione di beni immateriali,PRO
+entrate,4113,Alienazione di macchine e attrezzature agricole,PRO
+entrate,4114,Alienazione di animali,PRO
+entrate,4115,Alienazione di piante,PRO
+entrate,4116,Crediti v/Erario per Iva,SP4
+entrate,4117,"Entrate per Iva ""interna""",SP4
+entrate,4118,"Entrate per tributi ""interni""",SP4
+entrate,4121,Alienazione di partecipazioni in imprese di pubblici servizi,PRO
+entrate,4122,Alienazione di partecipazioni in altre imprese,PRO
+entrate,4123,Alienazione di titoli di Stato e altri titoli pubblici,PRO
+entrate,4124,Alienazione di altri titoli,PRO
+entrate,4125,Alienazione di partecipazioni in imprese pubbliche,SP8
+entrate,4198,"Altri concorsi, recuperi e rimborsi",SP5
+entrate,4199,Sopravvenienze attive,SP5
+entrate,4200,Alienazione di immobilizzazioni immateriali,VSN
+entrate,4201,Trasferimenti di capitale dallo Stato senza vincolo di destinazione,PRO
+entrate,4202,Trasferimenti di capitale dallo Stato con vincolo di destinazione per calamita naturali,PRO
+entrate,4203,Altri trasferimenti di capitale dallo Stato con vincolo di destinazione,PRO
+entrate,4204,Interessi attivi da altri,SP5
+entrate,4205,Proventi mobiliari,SP5
+entrate,4211,"Alienazione di beni mobili, macchine e attrezzature",SP7
+entrate,4212,Alienazione di beni immateriali,SP7
+entrate,4213,Trasferimenti in conto capitale  da Stato per concorso agli oneri di ammortamento di mutui,SP8
+entrate,4214,Trasferimenti in conto capitale  da Stato per la realizzazione di programmi Comunitari,SP8
+entrate,4215,Altri trasferimenti da Stato in conto capitale,SP8
+entrate,4216,Trasferimenti in conto capitale da altri enti dell'Amministrazione centrale,SP8
+entrate,4217,Trasferimenti in conto capitale da enti di ricerca dell'Amministrazione centrale,SP8
+entrate,4220,Trasferimenti in conto capitale da Enti di previdenza,SP8
+entrate,4231,Trasferimenti in conto capitale da altre Regioni e Province autonome,SP8
+entrate,4232,Trasferimenti in conto capitale da  Province,SP8
+entrate,4233,Trasferimenti in conto capitale da Citta metropolitane,SP8
+entrate,4234,Trasferimenti in conto capitale da Comuni,SP8
+entrate,4235,Trasferimenti in conto capitale da Unioni di Comuni,SP8
+entrate,4236,Trasferimenti in conto capitale da Comunita montane,SP8
+entrate,4237,Trasferimenti in conto capitale da Aziende sanitarie,SP8
+entrate,4238,Trasferimenti in conto capitale da Aziende ospedaliere,SP8
+entrate,4239,Trasferimenti in conto capitale da IRCCS pubblici,SP8
+entrate,4240,Trasferimenti in conto capitale da Enti di ricerca delle Amministrazioni locali,SP8
+entrate,4241,Trasferimenti in conto capitale da Camere di commercio,SP8
+entrate,4242,Trasferimenti in conto capitale da Autorita portuali,SP8
+entrate,4243,Trasferimenti in conto capitale da  Aziende di promozione turistica,SP8
+entrate,4244,Trasferimenti in conto capitale da Universita,SP8
+entrate,4245,Trasferimenti in conto capitale da Enti Parco Nazionali,SP8
+entrate,4246,Trasferimenti in conto capitale da ARPA,SP8
+entrate,4247,Trasferimenti in conto capitale da Enti e agenzie regionali,SP8
+entrate,4248,Trasferimenti in conto capitale da Organismi regionali interni,SP8
+entrate,4249,Trasferimenti in conto capitale da altri enti delle Amministrazioni locali,SP8
+entrate,4250,Trasferimenti in conto capitale da Istituti Zooprofilattici Sperimentali,SP8
+entrate,4251,Trasferimenti in conto capitale da Policlinici Universitari,SP8
+entrate,4252,Trasferimenti in conto capitale da Enti per il diritto allo studio,SP8
+entrate,4253,Trasferimenti in conto capitale da altre Regioni e Province autonome - Risorse UE,SP8
+entrate,4254,Trasferimenti in c/capitale interni derivanti dalla contabilizzazione di economie di spesa,SP8
+entrate,4301,Trasferimenti di capitale dalla Regione/Provincia autonoma senza vincolo di destinazione,PRO
+entrate,4302,Trasferimenti di capitale dalla Regione/Provincia autonoma con vincolo di destinazione per calamita naturali,PRO
+entrate,4303,Altri trasferimenti di capitale con vincolo di destinazione,PRO
+entrate,4304,Alienazione di altri titoli,VSN
+entrate,4311,Alienazione di partecipazioni in altre Amministrazioni pubbliche,SP7
+entrate,4312,Alienazione di altre partecipazioni,SP7
+entrate,4313,Alienazione di titoli di  Stato,SP7
+entrate,4314,Alienazione di altri titoli,SP7
+entrate,4321,Entrate derivanti da operazioni di cartolarizzazione immobiliare (per valori inferiori all'85% del valore del bene),SP3
+entrate,4322,Entrate derivanti da operazioni di cartolarizzazione finanziaria (per valori inferiori all'85% del valore del bene),SP3
+entrate,4323,Mutui e prestiti da BEI,SP3
+entrate,4324,Mutui e prestiti da altri - in euro,SP3
+entrate,4325,Mutui e prestiti da altri - in altre valute,SP3
+entrate,4326,Premi di liquidita' per operazioni in derivati a fronte di prestiti a medio e lungo termine,SP3
+entrate,4400,PRELIEVI DA CONTI BANCARI DI DEPOSITO,SP7
+entrate,4401,Trasferimenti di capitale da province,PRO
+entrate,4402,Trasferimenti di capitale da citta metropolitane,PRO
+entrate,4411,Trasferimenti di capitale da comuni,PRO
+entrate,4412,Trasferimenti di capitale da unioni di comuni,PRO
+entrate,4413,Premi di liquidita' per operazioni in derivati a fronte di prestiti obbligazionari,SP3
+entrate,4414,Riscossioni crediti da Comuni,SP7
+entrate,4415,Riscossioni crediti da Unioni di Comuni,SP7
+entrate,4416,Riscossioni crediti da Comunita montane,SP7
+entrate,4417,Riscossioni crediti da Aziende sanitarie,SP7
+entrate,4418,Riscossioni crediti da Aziende ospedaliere,SP7
+entrate,4419,Riscossioni crediti da Istituti di ricovero e cura a carattere scientifico pubblici,SP7
+entrate,4420,Trasferimenti di capitale da Comunita montane,PRO
+entrate,4423,Riscossioni crediti da altri soggetti,SP7
+entrate,4424,Riscossione crediti da imprese pubbliche,SP7
+entrate,4425,Riscossione crediti da imprese private,SP7
+entrate,4426,Riscossione crediti da Aziende ospedaliere universitarie,SP7
+entrate,4427,Riscossione crediti da Istituti zooprofilattici sperimentali,SP7
+entrate,4431,Trasferimenti di capitale da aziende sanitarie,PRO
+entrate,4432,Trasferimenti di capitale da aziende ospedaliere,PRO
+entrate,4433,Trasferimenti di capitale da IRCSS,PRO
+entrate,4434,Trasferimenti di capitale dai policlinici universitari,PRO
+entrate,4435,Trasferimenti di capitale dagli Istituti zooprofilattici sperimentali,PRO
+entrate,4441,Trasferimenti di capitale da aziende speciali,PRO
+entrate,4442,Trasferimenti di capitale da altre imprese di pubblici servizi,PRO
+entrate,4451,Trasferimenti di capitale da Unione europea,PRO
+entrate,4452,Trasferimenti di capitale da altri,PRO
+entrate,4461,Trasferimenti di capitale da Enti di previdenza,PRO
+entrate,4462,Trasferimenti di capitale da Organi costituzionali,PRO
+entrate,4463,Trasferimenti di capitale da Enti di ricerca,PRO
+entrate,4464,Trasferimenti di capitale da Camere di commercio,PRO
+entrate,4465,Trasferimenti di capitale da Autorita portuali,PRO
+entrate,4466,Trasferimenti di capitale da Aziende di promozione turistica,PRO
+entrate,4467,Trasferimenti di capitale da Universita,PRO
+entrate,4468,Trasferimenti di capitale da Enti Parco Nazionali,PRO
+entrate,4469,Trasferimenti di capitale da ARPA,PRO
+entrate,4470,Trasferimenti di capitale da Consorzi,PRO
+entrate,4499,Trasferimenti di capitale da altri enti del settore pubblico,PRO
+entrate,4501,Entrate da permessi di costruire,PRO
+entrate,4502,Altri trasferimenti di capitale da imprese,PRO
+entrate,4503,Riscossioni di crediti da Citta metropolitane,SP8
+entrate,4504,Riscossioni di crediti da Comuni,SP8
+entrate,4505,Riscossioni di crediti da Unioni di Comuni,SP8
+entrate,4506,Riscossioni di crediti da Comunita montane,SP8
+entrate,4507,Riscossioni di crediti da Aziende sanitarie,SP8
+entrate,4508,Riscossioni di crediti da Aziende ospedaliere,SP8
+entrate,4509,Riscossioni di crediti da IRCCS pubblici,SP8
+entrate,4510,Riscossioni di crediti da Enti di ricerca,SP8
+entrate,4511,Trasferimenti di capitale da famiglie,PRO
+entrate,4512,Trasferimenti di capitale da istituzioni sociali private,PRO
+entrate,4513,Trasferimenti di capitale da altri,PRO
+entrate,4514,Riscossioni di crediti da Universita,SP8
+entrate,4515,Riscossioni di crediti da Enti Parco Nazionali,SP8
+entrate,4516,Riscossioni di crediti da ARPA,SP8
+entrate,4517,Riscossioni di crediti da Enti e agenzie regionali,SP8
+entrate,4518,Riscossioni di crediti da organismi regionali interni,SP8
+entrate,4519,Riscossioni di crediti da altri enti delle Amministrazioni pubbliche,SP8
+entrate,4523,Riscossioni di crediti  da imprese private,SP8
+entrate,4524,Riscossioni di crediti  da imprese pubbliche,SP8
+entrate,4530,Riscossioni di crediti  da famiglie e Istituzioni Sociali private,SP8
+entrate,4540,Riscossioni di crediti  da prelievi da depositi bancari,SP8
+entrate,4550,Riscossioni di crediti  da altri,SP8
+entrate,4601,Riscossione di crediti da province,PRO
+entrate,4602,Riscossione di crediti da citta' metropolitane,PRO
+entrate,4611,Riscossione di crediti da comuni,PRO
+entrate,4612,Riscossione di crediti da unioni di comuni,PRO
+entrate,4620,Riscossione di crediti da Comunita' montane,PRO
+entrate,4631,Riscossione di crediti da aziende sanitarie,PRO
+entrate,4632,Riscossione di crediti da aziende ospedaliere,PRO
+entrate,4633,Riscossione di crediti da IRCSS,PRO
+entrate,4634,Riscossione di crediti dai policlinici universitari,PRO
+entrate,4635,Riscossione di crediti dagli Istituti zooprofilattici sperimentali,PRO
+entrate,4641,Riscossione di crediti da aziende speciali,PRO
+entrate,4642,Riscossione di crediti da altre imprese di pubblici servizi,PRO
+entrate,4651,Riscossione di crediti da altri enti del settore  pubblico,PRO
+entrate,4661,Prelievi da conti bancari di deposito,PRO
+entrate,4671,Riscossioni di crediti da imprese pubbliche,PRO
+entrate,4672,Riscossioni di crediti da imprese private,PRO
+entrate,4681,Riscossione di crediti da altri soggetti,PRO
+entrate,4682,Riscossione di crediti da famiglie,PRO
+entrate,4683,Riscossione di crediti da Istituzioni sociali private,PRO
+entrate,4999,Altre partite di giro,SP4
+entrate,5100,Anticipazioni di cassa,PRO
+entrate,5101,Contributi e trasferimenti in c/capitale da Stato,VSN
+entrate,5102,Contributi e trasferimenti da Regione e Prov. Autonoma per ripiani perdite,VSN
+entrate,5103,Contributi e trasferimenti da Regione e Prov. Autonoma per finanziamenti di investimenti e fondo di dotazione,VSN
+entrate,5104,Contributi e trasferimenti in c/capitale da province,VSN
+entrate,5105,Contributi e trasferimenti in c/capitale da citta' metropolitane,VSN
+entrate,5106,Contributi e trasferimenti in c/capitale da comuni,VSN
+entrate,5107,Contributi e trasferimenti in c/capitale da unioni di comuni,VSN
+entrate,5108,Contributi e trasferimenti in c/capitale da comunita' montane,VSN
+entrate,5109,Contributi e trasferimenti in c/capitale da aziende sanitarie,VSN
+entrate,5110,Contributi e trasferimenti in c/capitale da aziende ospedaliere,VSN
+entrate,5111,Contributi e trasferimenti in c/capitale da IRCCS pubblici - Fondazioni IRCCS,VSN
+entrate,5112,Contributi e trasferimenti in c/capitale dagli Istituti Zooprofilattici sperimentali,VSN
+entrate,5113,Contributi e trasferimenti in c/capitale da Policlinici universitari,VSN
+entrate,5114,Contributi e trasferimenti in c/capitale da Enti di previdenza,VSN
+entrate,5115,Contributi e trasferimenti in c/capitale da Enti di ricerca,VSN
+entrate,5116,Contributi e trasferimenti in c/capitale da Camere di commercio,VSN
+entrate,5117,Contributi e trasferimenti in c/capitale da Autorita' portuali,VSN
+entrate,5118,Contributi e trasferimenti in c/capitale da Aziende di promozione turistica,VSN
+entrate,5119,Contributi e trasferimenti in c/capitale da Universita',VSN
+entrate,5120,Contributi e trasferimenti in c/capitale da Enti Parco Nazionali,VSN
+entrate,5121,Contributi e trasferimenti in c/capitale da ARPA,VSN
+entrate,5199,Contributi e trasferimenti in c/capitale da altre Amministrazioni pubbliche,VSN
+entrate,5200,Ritenute erariali,SP3
+entrate,5201,Finanziamenti a breve termine in euro,PRO
+entrate,5202,Finanziamenti a breve termine in altre valute,PRO
+entrate,5203,Contributi e trasferimenti in c/capitale da Istituzioni sociali senza fine di lucro,VSN
+entrate,5211,Finanziamenti a breve termine in euro,SP7
+entrate,5212,Finanziamenti a breve termine in altre valute,SP7
+entrate,5221,Emissione di altri titoli obbligazionari  in euro,SP8
+entrate,5222,Emissione di altri titoli obbligazionari  in altre valute,SP8
+entrate,5300,Altre ritenute al personale per conto di terzi,SP3
+entrate,5301,Mutui da Cassa depositi e prestiti - gestione Tesoro,PRO
+entrate,5302,Mutui da Cassa depositi e prestiti - gestione CDP spa,PRO
+entrate,5303,Contributi e trasferimenti in c/capitale da soggetti esteri privati,VSN
+entrate,5304,Alienazione di altri titoli,SP5
+entrate,5311,Mutui e prestiti da enti del settore pubblico,PRO
+entrate,5312,Mutui e prestiti da Cassa Depositi e Prestiti - gestione Cassa Depositi e Prestiti spa,SP7
+entrate,5321,Entrate derivanti da operazioni di cartolarizzazione immobiliare (per valori inferiori all'85% del valore del bene),PRO
+entrate,5322,Entrate derivanti da operazioni di cartolarizzazione finanziaria (per valori inferiori all'85% del valore del bene),PRO
+entrate,5323,Mutui e prestiti da BEI,PRO
+entrate,5324,Mutui e prestiti da altri - in euro,PRO
+entrate,5325,Mutui e prestiti da altri - in altre valute,PRO
+entrate,5326,Premi di liquidita' per operazioni in derivati a fronte di prestiti a medio e lungo termine,PRO
+entrate,5400,Depositi cauzionali,SP3
+entrate,5401,Emissione di BOC/BOP in euro,PRO
+entrate,5402,Emissione di BOC/BOP in altre valute,PRO
+entrate,5411,Emissione di altri titoli obbligazionari in euro,PRO
+entrate,5412,Emissione di altri titoli obbligazionari in altre valute,PRO
+entrate,5413,Premi di liquidita' per operazioni in derivati a fronte di prestiti obbligazionari,PRO
+entrate,5414,Mutui e prestiti da altri - in euro,SP7
+entrate,5415,Mutui e prestiti da altri - in altre valute,SP7
+entrate,5500,Rimborso  spese per servizi per conto di terzi,SP3
+entrate,5511,Finanziamenti a breve termine  in euro,SP8
+entrate,5512,Finanziamenti a breve termine in altre valute,SP8
+entrate,5601,Rimborso di anticipazione di fondi per il servizio economato,SP3
+entrate,5610,ANTICIPAZIONI DI CASSA,SP8
+entrate,5701,Depositi per spese contrattuali,SP3
+entrate,5798,Destinazione incassi vincolati a  spese correnti ai sensi dell'art. 195 del TUEL,MON
+entrate,5799,Reintegro incassi vincolati ai sensi dell'art. 195 del TUEL,MON
+entrate,6100,Prelievi da conti bancari di deposito,VSN
+entrate,6101,Ritenute previdenziali e assistenziali al personale,PRO
+entrate,6102,Contributi e trasferimenti in c/capitale da enti di ricerca statali,SP5
+entrate,6103,Contributi e trasferimenti in c/capitale da altre amministrazioni pubbliche centrali,SP5
+entrate,6104,Contributi e trasferimenti in c/capitale da Regione e Prov. Autonoma,SP5
+entrate,6105,Contributi e trasferimenti in c/capitale da province,SP5
+entrate,6106,Contributi e trasferimenti in c/capitale da citta' metropolitane,SP5
+entrate,6107,Contributi e trasferimenti in c/capitale da comuni,SP5
+entrate,6108,Contributi e trasferimenti in c/capitale da unioni di comuni,SP5
+entrate,6109,Contributi e trasferimenti in c/capitale da comunita' montane,SP5
+entrate,6110,Contributi e trasferimenti in c/capitale da aziende sanitarie,SP5
+entrate,6111,Contributi e trasferimenti in c/capitale da aziende ospedaliere,SP5
+entrate,6112,Contributi e trasferimenti in c/capitale da IRCCS pubblici - Fondazioni IRCCS,SP5
+entrate,6113,Contributi e trasferimenti in c/capitale dagli Istituti Zooprofilattici sperimentali,SP5
+entrate,6114,Contributi e trasferimenti in c/capitale da Policlinici universitari,SP5
+entrate,6115,Contributi e trasferimenti in c/capitale da Enti di previdenza,SP5
+entrate,6116,Contributi e trasferimenti in c/capitale da Enti di ricerca locali,SP5
+entrate,6117,Contributi e trasferimenti in c/capitale da altre Camere di commercio,SP5
+entrate,6118,Contributi e trasferimenti in c/capitale da Unioni regionali delle Camere di commercio,SP5
+entrate,6119,Contributi e trasferimenti in c/capitale da Centri esteri delle Camere di Commercio,SP5
+entrate,6120,Contributi e trasferimenti in c/capitale da Unioncamere,SP5
+entrate,6121,Contributi e trasferimenti in c/capitale da Autorita' portuali,SP5
+entrate,6122,Contributi e trasferimenti in c/capitale da Aziende di promozione turistica,SP5
+entrate,6123,Contributi e trasferimenti in c/capitale da Universita',SP5
+entrate,6124,Contributi e trasferimenti in c/capitale da Enti Parco Nazionali,SP5
+entrate,6125,Contributi e trasferimenti in c/capitale da ARPA,SP5
+entrate,6130,Altre ritenute al personale per conto di terzi,SP7
+entrate,6140,Rimborso di anticipazione fondo economale,SP7
+entrate,6150,Depositi cauzionali,SP7
+entrate,6160,Rimborso per spese per servizi per conto di terzi,SP7
+entrate,6170,Fondi provenienti dalla Regione/Provincia autonoma per l'azienda policlicnico universitario,SP7
+entrate,6180,Fondi provenienti da altri soggetti per l'azienda policlicnico universitario,SP7
+entrate,6190,Riscossione per conto della Regione/Provincia autonoma - tassa regionale per il diritto allo studio,SP7
+entrate,6199,Contributi e trasferimenti in c/capitale da altre Amministrazioni pubbliche locali,SP5
+entrate,6200,Prelievi dai conti di tesoreria unica relativi alle gestioni stralcio e alla spesa in conto capitale,VSN
+entrate,6201,Ritenute erariali,PRO
+entrate,6202,Contributi e trasferimenti in c/capitale da altre Imprese,SP5
+entrate,6203,Contributi e trasferimenti in c/capitale da Famiglie,SP5
+entrate,6204,Contributi e trasferimenti in c/capitale da Istituzioni sociali senza fine di lucro,SP5
+entrate,6210,"Fondi provenienti dalla  Regione/Provincia autonoma per l'erogazione di contributi e altri servizi agli studenti (mensa, alloggi, ecc.)",SP7
+entrate,6220,Gestioni delegate e/o convenzionate,SP7
+entrate,6230,Altre Partite di Giro,SP7
+entrate,6300,Depositi per spese contrattuali,VSN
+entrate,6301,Altre ritenute al personale per conto di terzi,PRO
+entrate,6302,Contributi e trasferimenti in c/capitale da altre istituzioni estere,SP5
+entrate,6303,Contributi e trasferimenti in c/capitale da soggetti esteri privati,SP5
+entrate,6311,Reintegro fondi economali e carte aziendali,SP8
+entrate,6312,Depositi cauzionali,SP8
+entrate,6313,Rimborso per spese per servizi per conto di terzi,SP8
+entrate,6314,Depositi per spese contrattuali,SP8
+entrate,6315,Sistema di  Tesoreria regionale/provinciale,SP8
+entrate,6316,Reintegro ordini di accreditamento ai funzionari delegati,SP8
+entrate,6317,Anticipazioni sanita,SP8
+entrate,6318,Altre partite di giro,SP8
+entrate,6319,Anticipazioni di tesoreria,SP8
+entrate,6400,Depositi cauzionali,VSN
+entrate,6401,Depositi cauzionali,PRO
+entrate,6420,Riscossioni derivanti dalla chiusura di acconti e anticipazioni erogate dall'azienda,VSN
+entrate,6430,Acconti erogati dalla Regione/Provincia autonoma,VSN
+entrate,6450,Estinzione mandati provvisori per le spese di personale,VSN
+entrate,6460,Reintegro ordini di accreditamento ai funzionari delegati,VSN
+entrate,6500,Altre operazioni finanziarie,VSN
+entrate,6501,Rimborso  spese per servizi per conto di terzi,PRO
+entrate,6502,Rimborsi  spese elettorali a carico di altre amministrazioni,PRO
+entrate,6601,Rimborso di anticipazione di fondi per il servizio economato,PRO
+entrate,6701,Depositi per spese contrattuali,PRO
+entrate,6798,Destinazione incassi vincolati a spese correnti ai sensi dell'art. 195 del TUEL,PRO
+entrate,6799,Reintegro incassi vincolati ai sensi dell'art. 195 del TUEL,PRO
+entrate,6910,Ritenute erariali,VSN
+entrate,6911,Ritenute previdenziali e assistenziali al personale,VSN
+entrate,6912,Altre ritenute al personale per conto di terzi,VSN
+entrate,7100,Anticipazioni di cassa,VSN
+entrate,7200,Restituzione depositi versati dall'Ente,SP5
+entrate,7201,Mutui da Cassa depositi e prestiti - gestione Tesoro,VSN
+entrate,7202,Mutui da Cassa depositi e prestiti - gestione CDP spa,VSN
+entrate,7300,Mutui e prestiti da altri soggetti,VSN
+entrate,7350,Restituzione fondi economali,SP5
+entrate,7401,Riscossione di crediti da Camere di Commercio,SP5
+entrate,7402,Riscossione di crediti da Unioni regionali,SP5
+entrate,7403,Riscossione di crediti da altre amministrazioni pubbliche,SP5
+entrate,7404,Riscossione di crediti da aziende speciali,SP5
+entrate,7405,Riscossione di crediti da altre imprese,SP5
+entrate,7406,Riscossione di crediti da dipendenti,SP5
+entrate,7407,Riscossione di crediti da famiglie,SP5
+entrate,7408,Riscossione di crediti da istituzioni sociali private,SP5
+entrate,7409,Riscossione di crediti da soggetti esteri,SP5
+entrate,7500,Altre operazioni finanziarie,SP5
+entrate,8100,Anticipazioni di cassa,SP5
+entrate,8200,Mutui e prestiti,SP5
+entrate,9000,TRASFERIMENTI INTERNI DI LIQUIDITA',SP4
+entrate,9995,INCASSI DA REGOLARIZZARE DERIVANTI DALLA  DESTINAZIONE DI INCASSI VINCOLATI A SPESE CORRENTI (riscossioni codificate dal tesoriere),PRO
+entrate,9996,INCASSI DA REGOLARIZZARE DERIVANTI DAL REINTEGRO DI INCASSI VINCOLATI (riscossioni codificate dal tesoriere),PRO
+entrate,9998,INCASSI DA REGOLARIZZARE DERIVANTI DALLE ANTICIPAZIONI DI CASSA  (riscossioni codificate dal tesoriere),PRO
+entrate,9999,ALTRI INCASSI DA REGOLARIZZARE (riscossioni codificate dal tesoriere),PRO
+uscite,001,COMPETENZE FISSE,STA
+uscite,002,COMPONENTI DI RETRIBUZIONE CONNESSE AL RISULTATO,STA
+uscite,003,ALTRE INDENNITA',STA
+uscite,004,STRAORDINARIO,STA
+uscite,005,CONTRIBUTI ED ONERI,STA
+uscite,006,INDENNITA'  DI MISSIONE IN ITALIA,STA
+uscite,007,INDENNITA'  DI MISSIONE ALL'ESTERO,STA
+uscite,008,SPESE DI MISSIONE IN ITALIA,STA
+uscite,009,SPESE DI MISSIONE ALL'ESTERO,STA
+uscite,010,INCARICHI,STA
+uscite,011,GETTONI DI PRESENZA,STA
+uscite,012,BORSE DI STUDIO E SUSSIDI,STA
+uscite,013,BUONI PASTO,STA
+uscite,014,"CENTRI ATTIVITA' SOCIALI, SPORTIVE E CULTURALI",STA
+uscite,015,CONTRIBUTI PER PRESTAZIONI SANITARIE,STA
+uscite,016,CONTRIBUTI AGGIUNTIVI,STA
+uscite,017,INDENNIZZI,STA
+uscite,018,TRASLOCHI E TRASPORTI A FAVORE DEL PERSONALE,STA
+uscite,019,CARTA,STA
+uscite,020,CANCELLERIA,STA
+uscite,021,STAMPATI,STA
+uscite,022,GIORNALI E RIVISTE,STA
+uscite,023,PUBBLICAZIONI,STA
+uscite,024,BENI ALIMENTARI,STA
+uscite,025,VESTIARIO,STA
+uscite,026,EQUIPAGGIAMENTO,STA
+uscite,027,"CARBURANTI, COMBUSTIBILI E LUBRIFICANTI",STA
+uscite,028,"ACCESSORI PER UFFICI, ALLOGGI E MENSE",STA
+uscite,029,ACCESSORI PER ATTIVITA'  SPORTIVE E RICREATIVE,STA
+uscite,030,STRUMENTI TECNICO-SPECIALISTICI,STA
+uscite,031,MATERIALE TECNICO-SPECIALISTICO,STA
+uscite,032,MATERIALE INFORMATICO,STA
+uscite,033,"MEDICINALI, MATERIALE SANITARIO E IGIENICO",STA
+uscite,034,CONSULENZA GIURIDICO-AMMINISTRATIVA,STA
+uscite,035,CONSULENZA TECNICO-SCIENTIFICA,STA
+uscite,036,CONSULENZA INFORMATICA,STA
+uscite,037,INTERPRETARIATO E TRADUZIONI,STA
+uscite,038,ESPERTI ESTERNI,STA
+uscite,039,ALTRE CONSULENZE,STA
+uscite,040,"ASSISTENZA PSICOLOGICA, SOCIALE E RELIGIOSA",STA
+uscite,041,ASSISTENZA MEDICO-SANITARIA,STA
+uscite,042,PUBBLICITA',STA
+uscite,043,ORGANIZZAZIONE MANIFESTAZIONI E CONVEGNI,STA
+uscite,044,FORMAZIONE PROFESSIONALE GENERICA,STA
+uscite,045,FORMAZIONE PROFESSIONALE SPECIALISTICA,STA
+uscite,046,ADDESTRAMENTO PERSONALE,STA
+uscite,047,MANUTENZIONE ORDINARIA DI IMMOBILI,STA
+uscite,048,"MANUTENZIONE ORDINARIA DI MOBILI, ARREDI E ACCESSORI",STA
+uscite,049,MANUTENZIONE ORDINARIA DI IMPIANTI E MACCHINARI,STA
+uscite,050,MANUTENZIONE ORDINARIA DI MEZZI DI TRASPORTO,STA
+uscite,051,MANUTENZIONE ORDINARIA DI MEZZI DI HARDWARE,STA
+uscite,052,MANUTENZIONE ORDINARIA DI MEZZI DI SOFTWARE,STA
+uscite,053,MANUTENZIONE ORDINARIA DI ALTRI BENI,STA
+uscite,054,"NOLEGGI, LOCAZIONI E LEASING DI IMP. E MACCHINARI",STA
+uscite,055,"NOLEGGI, LOCAZIONI E LEASING DI IMMOBILI",STA
+uscite,056,"NOLEGGI, LOCAZIONI E LEASING DI HARDWARE",STA
+uscite,057,"NOLEGGI, LOCAZIONI E LEASING DI LICENZE",STA
+uscite,058,"NOLEGGI, LOCAZIONI E LEASING DI MEZZI DI TRASPORTO",STA
+uscite,059,"NOLEGGI, LOCAZIONI E LEASING DI ALTRI BENI",STA
+uscite,060,UTENZE E CANONI DI TELEFONIA FISSA,STA
+uscite,061,UTENZE E CANONI DI TELEFONIA MOBILE,STA
+uscite,062,UTENZE E CANONI PER RETI DI TRASMISSIONE,STA
+uscite,063,UTENZE E CANONI PER ENERGIA ELETTRICA,STA
+uscite,064,UTENZE E CANONI PER ACQUA,STA
+uscite,065,UTENZE E CANONI PER GAS,STA
+uscite,066,UTENZE E CANONI PER ALTRI SERVIZI,STA
+uscite,067,SERVIZI DI RISTORAZIONE PER PERSONALE DI LEVA,STA
+uscite,068,SERVIZI DI RISTORAZIONE PER PERSONALE CIVILE E MILITARE,STA
+uscite,069,SERVIZI DI SORVEGLIANZA E CUSTODIA,STA
+uscite,070,SERVIZI DI PULIZIA E LAVANDERIA,STA
+uscite,071,STAMPA E RILEGATURA,STA
+uscite,072,"TRASPORTI, TRASLOCHI E FACCHINAGGIO",STA
+uscite,073,PRESTAZIONI ARTIGIANALI,STA
+uscite,075,ALTRI SERVIZI AUSILIARI,STA
+uscite,076,GIUDICI POPOLARI,STA
+uscite,078,COMMISSIONI ELETTORALI,STA
+uscite,079,SERVIZIO CIVILE SOSTITUTIVO,STA
+uscite,080,COLLABORAZIONE CON LE ISTITUZIONI,STA
+uscite,081,ONERI POSTALI E TELEGRAFICI,STA
+uscite,082,ASSICURAZIONI,STA
+uscite,083,CARTE VALORI E VALORI BOLLATI,STA
+uscite,084,RAPPRESENTANZA,STA
+uscite,085,PUBBLICAZIONE BANDI DI GARA,STA
+uscite,087,ISCRIZIONE ORDINE PROFESSIONALE,STA
+uscite,088,PARTECIPAZIONE AD ORGANISMI INTERNI ED INTERNAZIONALI,STA
+uscite,089,ALTRI SERVIZI DIVERSI,STA
+uscite,090,ONERI DERIVANTI DA RAPPORTI CON TERZI,STA
+uscite,091,SPESE PER DIFFERENZE DI CAMBIO,STA
+uscite,092,ESBORSO DA CONTENZIOSO VERSO PERSONALE DIPENDENTE,STA
+uscite,093,ESBORSO DA CONTENZIOSO VERSO FORNITORI,STA
+uscite,094,ESBORSO DA CONTENZIOSO VERSO CITTADINI,STA
+uscite,098,IMPOSTE DI REGISTRO,STA
+uscite,099,IMPOSTA SUL VALORE AGGIUNTO,STA
+uscite,100,TASSE DI POSSESSO PER MEZZI DI TRASPORTO,STA
+uscite,101,ALTRE IMPOSTE SULLA PRODUZIONE,STA
+uscite,102,TASSE DI RIMOZIONE RIFIUTI SOLIDI URBANI,STA
+uscite,1030,Fondo di riserva per la reiscrizione residui perenti di parte corrente,SP8
+uscite,104,TASSE PER PASSI CARRABILI,STA
+uscite,105,ALTRI TRIBUTI PER CONFERIMENTO DI DIRITTI,STA
+uscite,106,INTERESSI SU TITOLI A BREVE TERMINE,STA
+uscite,107,DIFFERENZE DI CAMBIO PER DEBITO PUBBLICO,STA
+uscite,108,DISAGGIO DI EMISSIONE PER DEBITO PUBBLICO,STA
+uscite,109,COMMISSIONI PER EMISSIONE TITOLI,STA
+uscite,110,INTERESSI PER FINANZIAMENTI A MEDIO-LUNGO TERMINE,STA
+uscite,1101,Competenze fisse per il personale a tempo indeterminato,PRO
+uscite,1102,Straordinario per il personale tempo indeterminato,PRO
+uscite,1103,Altre competenze ed indennita accessorie per il personale a tempo indeterminato,PRO
+uscite,1104,Competenze fisse ed accessorie per il personale a tempo determinato,PRO
+uscite,1105,"Altre spese di personale (lavoro flessibile: personale con contratto di formazione e lavoro, lavoratori socialmente utili)",PRO
+uscite,1106,Rimborsi spese per personale comandato,PRO
+uscite,1107,Straordinario al personale per consultazioni elettorali,PRO
+uscite,1109,Arretrati di anni precedenti,PRO
+uscite,111,DIFFERENZE DI CAMBIO PER FINANZIAMENTI A MEDIO-LUNGO TERMINE,STA
+uscite,1110,Compensi per collaborazioni coordinate e continuative,PRO
+uscite,1111,Contributi obbligatori per il personale,PRO
+uscite,1112,Contributi previdenza complementare,PRO
+uscite,1113,Contributi per indennita di fine servizio e accantonamenti TFR,PRO
+uscite,1114,Contributi aggiuntivi,PRO
+uscite,1115,Contributi relativi ad arretrati di anni precedenti,PRO
+uscite,112,COMMISSIONI PER FINANZIAMENTI A MEDIO-LUNGO TERMINE,STA
+uscite,1121,Borse di studio e sussidi per il personale,PRO
+uscite,1122,"Centri attivita sociali, sportive e culturali",PRO
+uscite,1123,Contributi per prestazioni sanitarie,PRO
+uscite,1124,Indennizzi,PRO
+uscite,113,INTERESSI PER FINANZIAMENTI A BREVE TERMINE,STA
+uscite,1131,Pensioni,PRO
+uscite,1132,Pensioni integrative,PRO
+uscite,1133,Altri oneri per il personale in quiescenza,PRO
+uscite,1134,Arretrati di anni precedenti erogati al personale in quiescenza,PRO
+uscite,114,DIFFERENZE DI CAMBIO PER FINANZIAMENTI A BREVE TERMINE,STA
+uscite,1141,Arretrati di anni precedenti al personale docente e ai ricercatori a tempo indeterminato,SP7
+uscite,1142,Arretrati di anni precedenti ai dirigenti  a tempo indeterminato,SP7
+uscite,1143,Arretrati di anni precedenti al personale tecnico amministrativo a tempo indeterminato,SP7
+uscite,1144,Arretrati di anni precedenti ai collaboratori ed esperti linguistici di madre lingua a tempo indeterminato,SP7
+uscite,115,COMMISSIONI PER FINANZIAMENTI A BREVE TERMINE,STA
+uscite,1151,Indennita al personale docente e ai ricercatori a tempo indeterminato equiparato al Servizio Sanitario Nazionale,SP7
+uscite,1152,Indennita ai dirigenti a tempo indeterminato equiparati al Servizio Sanitario Nazionale,SP7
+uscite,1153,Indennita  al personale tecnico amministrativo a tempo indeterminato equiparato al Servizio Sanitario Nazionale,SP7
+uscite,116,PREMI PER LOTTO,STA
+uscite,117,PREMI PER LOTTERIE,STA
+uscite,118,PREMI PER ALTRI GIOCHI,STA
+uscite,1199,"Compensi, indennita e rimborsi agli altri organi dell'Ente",SP4
+uscite,1201,"Carta, cancelleria e stampati",PRO
+uscite,1202,"Carburanti, combustibili e lubrificanti",PRO
+uscite,1203,Materiale informatico,PRO
+uscite,1204,Materiale e strumenti tecnico-specialistici,PRO
+uscite,1205,"Pubblicazioni, giornali e riviste",PRO
+uscite,1206,"Medicinali, materiale sanitario e igienico",PRO
+uscite,1207,Acquisto di beni per spese di rappresentanza,PRO
+uscite,1208,Equipaggiamenti e vestiario,PRO
+uscite,1209,Acquisto di beni di consumo per consultazioni elettorali,PRO
+uscite,1210,Altri materiali di consumo,PRO
+uscite,1211,Acquisto di derrate alimentari,PRO
+uscite,1212,Materiali e strumenti per manutenzione,PRO
+uscite,1213,"Materiale divulgativo sui parchi, gadget e prodotti tipici locali",PRO
+uscite,1214,Trattamento di missioni e rimborsi spese viaggi,SP4
+uscite,1215,Equo indennizzo,SP4
+uscite,1216,Interventi assistenziali a favore del personale,SP4
+uscite,1217,Arretrati di anni precedenti al personale a tempo indeterminato,SP4
+uscite,1218,Arretrati di anni precedenti al personale a tempo determinato,SP4
+uscite,1219,Arretrati di anni precedenti al personale a tempo determinato,SP6
+uscite,1220,TFR a carico direttamente dell'Ente,SP6
+uscite,1221,Competenze accessorie ai direttori amministrativi a tempo determinato,SP7
+uscite,1222,Competenze accessorie ai dirigenti  a tempo determinato,SP7
+uscite,1223,Competenze accessorie al personale tecnico amministrativo  a tempo determinato,SP7
+uscite,1224,Competenze accessorie ai collaboratori ed esperti linguistici di madre lingua  a tempo determinato,SP7
+uscite,1230,Straordinario al personale tecnico amministrativo  a tempo determinato,SP7
+uscite,1231,Competenze accessorie ai ricercatori a tempo determinato,SP7
+uscite,1232,"Centri attivita sociali, sportive e culturali",SP8
+uscite,1233,Equo indennizzo,SP8
+uscite,1234,Provvidenze  a favore del personale,SP8
+uscite,1240,Indennita al  personale a tempo determinato equiparato al Servizio Sanitario Nazionale,SP7
+uscite,1241,Pensioni,SP8
+uscite,1242,Pensioni integrative,SP8
+uscite,1243,Altri,SP8
+uscite,1251,Arretrati di anni precedenti ai direttori amministrativi,SP7
+uscite,1252,Arretrati di anni precedenti ai dirigenti  a tempo determinato,SP7
+uscite,1253,Arretrati di anni precedenti al personale tecnico amministrativo a tempo determinato,SP7
+uscite,1254,Arretrati di anni precedenti ai collaboratori ed esperti linguistici di madre lingua a tempo determinato,SP7
+uscite,1255,Arretrati di anni precedenti ai ricercatori a tempo determinato,SP7
+uscite,1256,Indennita di missione e rimborsi spese viaggi,SP8
+uscite,1257,Rimborsi spese per personale comandato,SP8
+uscite,1258,Altri oneri per il personale,SP8
+uscite,1299,Altri oneri per il personale,SP4
+uscite,1301,Contributi obbligatori per il personale,SP2
+uscite,1302,Contratti di servizio per trasporto,PRO
+uscite,1303,Contratti di servizio per smaltimento rifiuti,PRO
+uscite,1304,Contratti di servizio per riscossione tributi,PRO
+uscite,1305,Lavoro interinale,PRO
+uscite,1306,Altri contratti di servizio,PRO
+uscite,1307,Incarichi professionali,PRO
+uscite,1308,Organizzazione manifestazioni e convegni,PRO
+uscite,1309,Corsi di formazione per il proprio personale,PRO
+uscite,1310,Altri corsi di formazione,PRO
+uscite,1311,Manutenzione ordinaria e riparazioni di immobili,PRO
+uscite,1312,Manutenzione ordinaria e riparazioni di automezzi,PRO
+uscite,1313,Altre spese di manutenzione ordinaria e riparazioni,PRO
+uscite,1314,Servizi ausiliari e spese di pulizia,PRO
+uscite,1315,Utenze e canoni per telefonia e reti di trasmissione,PRO
+uscite,1316,Utenze e canoni per energia elettrica,PRO
+uscite,1317,Utenze e canoni per acqua,PRO
+uscite,1318,Utenze e canoni per riscaldamento,PRO
+uscite,1319,Utenze e canoni per altri servizi,PRO
+uscite,1320,Acquisto di servizi per consultazioni elettorali,PRO
+uscite,1321,Accertamenti sanitari resi necessari dall'attivita lavorativa,PRO
+uscite,1322,Spese postali,PRO
+uscite,1323,Assicurazioni,PRO
+uscite,1324,Acquisto di servizi per spese di rappresentanza,PRO
+uscite,1325,Spese per gli organi istituzionali dell'ente - Indennita,PRO
+uscite,1326,Spese per gli organi istituzionali dell'ente - Rimborsi,PRO
+uscite,1327,Buoni pasto e mensa per il personale,PRO
+uscite,1329,Assistenza informatica e manutenzione software,PRO
+uscite,1330,Trattamento di missione e rimborsi spese viaggi,PRO
+uscite,1331,Spese per liti (patrocinio legale),PRO
+uscite,1332,Altre spese per servizi,PRO
+uscite,1333,Rette di ricovero in strutture per anziani/minori/handicap ed altri servizi connessi,PRO
+uscite,1334,Mense scolastiche,PRO
+uscite,1335,Servizi scolastici,PRO
+uscite,1336,Organismi e altre Commissioni istituiti presso l'ente,PRO
+uscite,1337,Spese per pubblicita',PRO
+uscite,1338,Global service,PRO
+uscite,1339,Collaborazioni coordinate e continuative (Co.co.co),PRO
+uscite,1340,Rimborsi per il coordinamento nazionale dell'ambiente,PRO
+uscite,1341,Cancelleria e materiale informatico e tecnico,SP8
+uscite,1342,"Carburanti, combustibili e lubrificanti",SP8
+uscite,1343,"Pubblicazioni, giornali e riviste",SP8
+uscite,1344,Acquisto di beni per referendum,SP8
+uscite,1345,Altri materiali di consumo,SP8
+uscite,1346,Contratti di servizio per trasporto,SP8
+uscite,1347,Altri contratti di servizio,SP8
+uscite,1348,"Studi, consulenze, indagini e gettoni di presenza",SP8
+uscite,1349,Organizzazione manifestazioni e convegni,SP8
+uscite,1350,Corsi di formazione organizzati per terzi,SP8
+uscite,1351,Manutenzione ordinaria e riparazioni di immobili,SP8
+uscite,1352,Manutenzione ordinaria e riparazioni di automezzi,SP8
+uscite,1353,Altre spese di manutenzione ordinaria e riparazioni,SP8
+uscite,1354,"Servizi ausiliari, spese di pulizia, traslochi e facchinaggio",SP8
+uscite,1355,Utenze e canoni per telefonia e reti di trasmissione,SP8
+uscite,1356,"Utenze e canoni per energia elettrica, acqua e gas",SP8
+uscite,1357,Utenze e canoni per altri servizi,SP8
+uscite,1358,Acquisto di servizi per referendum,SP8
+uscite,1359,Spese postali,SP8
+uscite,1360,Assicurazioni,SP8
+uscite,1361,Acquisto di servizi per spese di rappresentanza,SP8
+uscite,1362,Assistenza informatica e manutenzione software,SP8
+uscite,1363,Spese per liti (patrocinio legale),SP8
+uscite,1364,Altre spese per servizi,SP8
+uscite,1365,Acquisto di servizi sanitari per assistenza ospedaliera da soggetti privati,SP8
+uscite,1366,Acquisto di servizi sanitari per assistenza ospedaliera da pubblico,SP8
+uscite,1367,Acquisto di altri beni e servizi sanitari,SP8
+uscite,1399,Altri materiali di consumo,SP4
+uscite,1401,Noleggi,PRO
+uscite,1402,Locazioni,PRO
+uscite,1403,Leasing operativo,PRO
+uscite,1404,Licenze software,PRO
+uscite,1405,Spese per pubblicazioni,SP4
+uscite,1406,Spese postali,SP4
+uscite,1407,Assicurazioni,SP4
+uscite,1408,Spese di rappresentanza,SP4
+uscite,1409,Assistenza informatica e manutenzione software,SP4
+uscite,1410,"Spese per liti, arbitraggi, risarcimenti ed accessori (esclusa l'obbligazione principale)",SP4
+uscite,1411,Smaltimento rifiuti nocivi,SP4
+uscite,1412,Utenze telefoniche,SP4
+uscite,1413,"Energia elettrica, gas, riscaldamento ed acqua",SP4
+uscite,1414,Altre utenze e canoni,SP4
+uscite,1415,Manutenzione ordinaria e riparazione di immobili,SP4
+uscite,1416,Manutenzione ordinaria e riparazione di apparecchiature,SP4
+uscite,1417,Manutenzione ordinaria e riparazione di automezzi,SP4
+uscite,1418,Altre spese di manutenzione ordinaria e riparazioni,SP4
+uscite,1419,"Servizi ausiliari, traslochi e facchinaggio",SP4
+uscite,1420,Locazioni,SP4
+uscite,1421,Noleggi e spese accessorie,SP4
+uscite,1422,Leasing operativo ed altre forme di locazione,SP4
+uscite,1423,Licenze software,SP4
+uscite,1424,Spese per pubblicita,SP4
+uscite,1425,IVA a credito,SP4
+uscite,1426,Spese correnti per brevetti,SP4
+uscite,1427,Spese per publicita',SP6
+uscite,1428,IVA a credito,SP6
+uscite,1429,Contributi prev. complementare per il personale amministrativo e tecnico a tempo determinato,SP7
+uscite,143,ASSEMBLEE LEGISLATIVE,STA
+uscite,1430,Contributi prev. complementare per i collaboratori ed esperti linguistici di madre lingua a tempo determinato,SP7
+uscite,1431,Contributi prev. complementare per ricercatori a tempo determinato,SP7
+uscite,144,CORTE COSTITUZIONALE,STA
+uscite,1441,Contributi per inden. fine serv. e TFR per il personale docente e per i ricercatori a tempo indeterminato,SP7
+uscite,1442,Contributi per inden. fine serv. e TFR per i dirigenti  a tempo indeterminato,SP7
+uscite,1443,Contributi per inden. fine serv. e TFR per il personale tecnico-amministrativo a tempo indeterminato,SP7
+uscite,1444,Contributi per inden. fine serv. e TFR per i collaboratori ed esperti linguistici di madre lingua a tempo indeterminato,SP7
+uscite,1445,Contributi per inden. fine serv. e TFR sulle supplenze personale docente e ricercatori,SP7
+uscite,1446,Contributi per inden. fine serv. e TFR sul personale docente e ricercatori a contratto,SP7
+uscite,1447,Contributi per inden. fine serv. e TFR per i direttori amministrativi,SP7
+uscite,1448,Contributi per inden. fine serv. e TFR per  i dirigenti a tempo determinato,SP7
+uscite,1449,Contributi per inden. fine serv. e TFR per il personale amministrativo e tecnico a tempo determinato,SP7
+uscite,145,PRESIDENZA DELLA REPUBBLICA,STA
+uscite,1450,Contributi per inden. fine serv. e TFR per i collaboratori ed esperti linguistici di madre lingua a tempo determinato,SP7
+uscite,1451,Contributi per inden. fine serv. e TFR per i ricercatori a tempo determinato,SP7
+uscite,146,CONSIGLIO NAZIONALE DELL'ECONOMIA E DEL LAVORO,STA
+uscite,1461,Altri contributi per il personale docente e per i ricercatori a tempo indeterminato,SP7
+uscite,1462,Altri contributi per i dirigenti a tempo indeterminato,SP7
+uscite,1463,Altri contributi per il personale tecnico-amministrativo a tempo indeterminato,SP7
+uscite,1464,Altri contributi  per i collaboratori ed esperti linguistici di madre lingua a tempo indeterminato,SP7
+uscite,1465,Altri contributi sulle supplenze personale docente e  ricercatori,SP7
+uscite,1466,Altri contributi sul personale docente e  ricercatori a contratto,SP7
+uscite,1467,Altri contributi per i direttori amministrativi,SP7
+uscite,1468,Altri contributi per i dirigenti a tempo determinato,SP7
+uscite,1469,Altri contributi per il personale amministrativo e tecnico a tempo determinato,SP7
+uscite,147,CONSIGLIO SUPERIORE DELLA MAGISTRATURA,STA
+uscite,1470,Altri contributi per i collaboratori ed esperti linguistici di madre lingua,SP7
+uscite,1471,Altri contributi per i ricercatori a tempo determinato,SP7
+uscite,148,CONSIGLIO DI STATO E TRIBUNALI AMMINISTRATIVI REGIONALI,STA
+uscite,149,CORTE DEI CONTI,STA
+uscite,1499,Altri utilizzi di beni di terzi,PRO
+uscite,150,PRESIDENZA DEL CONSIGLIO DEI MINISTRI,STA
+uscite,1501,Trasferimenti correnti a Regione/Provincia autonoma,PRO
+uscite,1502,TFR a carico direttamente dell'azienda,VSN
+uscite,1503,Rimborsi spese per personale comandato,VSN
+uscite,151,AGENZIE,STA
+uscite,1510,Formazione del personale non docente,SP7
+uscite,1511,Trasferimenti correnti a province,PRO
+uscite,1512,Trasferimenti correnti a citta metropolitane,PRO
+uscite,1513,Trasferimenti correnti ad Enti di ricerca delle Amministrazioni centrali,SP8
+uscite,152,AUTORITA',STA
+uscite,1520,Buoni pasto,SP7
+uscite,1521,Trasferimenti correnti a comuni,PRO
+uscite,1522,Trasferimenti correnti a comuni per consultazioni elettorali,PRO
+uscite,1523,Trasferimenti correnti a unioni di comuni,PRO
+uscite,153,ENTI PRODUTTORI DI SERV. ECON. E DI REGOLAZ. ATTIVITA' ECON.,STA
+uscite,1530,Mensa,SP7
+uscite,1531,Trasferimenti correnti a comunita montane,PRO
+uscite,1532,Trasferimenti correnti a Province,SP8
+uscite,1533,Trasferimenti correnti a Citta metropolitane,SP8
+uscite,1534,Trasferimenti correnti a Comuni per referendum e spese elettorali,SP8
+uscite,1535,Altri trasferimenti correnti ai Comuni,SP8
+uscite,1536,Trasferimenti correnti ad Unioni di comuni,SP8
+uscite,1537,Trasferimenti correnti  a Comunita montane,SP8
+uscite,1538,Trasferimenti correnti ad Aziende sanitarie,SP8
+uscite,1539,Trasferimenti correnti ad Aziende ospedaliere,SP8
+uscite,154,"ENTI PRODUTTORI DI SERVIZI ASSISTENZIALI, RICREATIVI E CULTU",STA
+uscite,1540,Compensi per commissioni di concorso,SP7
+uscite,1541,Trasferimenti correnti ad aziende sanitarie,PRO
+uscite,1542,Trasferimenti correnti ad aziende ospedaliere,PRO
+uscite,1543,Trasferimenti correnti ad IRCCS pubblici,PRO
+uscite,1544,Trasferimenti correnti ai policlinici universitari,PRO
+uscite,1545,Trasferimenti correnti agli Istituti zooprofilattici sperimentali,PRO
+uscite,1546,Trasferimenti correnti a Enti Parco Nazionali,SP8
+uscite,1547,Trasferimenti correnti a ARPA,SP8
+uscite,1548,Trasferimenti correnti a Organismi regionali interni,SP8
+uscite,1549,Trasferimenti correnti ad Enti e Agenzie regionali,SP8
+uscite,155,ENTI DI RICERCA,STA
+uscite,1550,Indennita di missione e rimborsi spese viaggi,SP7
+uscite,1551,Trasferimenti correnti ad aziende speciali,PRO
+uscite,1552,Trasferimenti correnti ad altre imprese di pubblici servizi,PRO
+uscite,1553,Trasferimenti correnti a Enti per il diritto allo studio,SP8
+uscite,1554,Trasferimenti correnti ad altre Regioni e Province autonome - Risorse UE,SP8
+uscite,1555,Trasferimenti ripiano gestioni liquidatorie ex UU.SS.LL.,SP8
+uscite,1556,Trasferimenti alle Province di quote di tributi regionali,SP8
+uscite,1557,Trasferimenti ai Comuni di quote di tributi regionali,SP8
+uscite,1558,Fondo sperimentale regionale di riequilibrio a Province,SP8
+uscite,1559,Fondo sperimentale regionale di riequilibrio a Comuni,SP8
+uscite,1560,Equo indennizzo,SP7
+uscite,1561,Trasferimenti correnti a Enti di previdenza,PRO
+uscite,1562,Trasferimenti correnti a Enti di ricerca,PRO
+uscite,1563,Trasferimenti correnti a Camere di commercio,PRO
+uscite,1564,Trasferimenti correnti a Autorita portuali,PRO
+uscite,1565,Trasferimenti correnti a Aziende di promozione turistica,PRO
+uscite,1566,Trasferimenti correnti a Universita,PRO
+uscite,1567,Trasferimenti correnti a Enti Parco Nazionali,PRO
+uscite,1568,Trasferimenti correnti a ARPA,PRO
+uscite,1569,Trasferimenti correnti a altri enti del settore pubblico,PRO
+uscite,157,REGIONI,STA
+uscite,1570,Trasferimenti correnti a Stato,PRO
+uscite,1571,Trasferimenti correnti a imprese pubbliche,PRO
+uscite,1572,Trasferimenti correnti a imprese private,PRO
+uscite,158,PROVINCE E CITTA'  METROPOLITANE,STA
+uscite,1580,Accertamenti sanitari resi necessari dall'attivita lavorativa,SP7
+uscite,1581,Trasferimenti correnti a famiglie,PRO
+uscite,1582,Trasferimenti correnti a istituzioni sociali private,PRO
+uscite,1583,Trasferimenti correnti ad altri,PRO
+uscite,159,ENTI PRODUTTORI DI SERVIZI SANITARI,STA
+uscite,1590,Altri oneri per il personale,SP7
+uscite,1599,Altri oneri per il personale,VSN
+uscite,160,"ENTI LOCALI PRODUTTORI DI SERVIZI ASSISTENZIALI, RICREATIVI",STA
+uscite,1601,Interessi passivi a Cassa depositi e prestiti - gestione Tesoro,PRO
+uscite,1602,Interessi passivi a Cassa depositi e prestiti - gestione CDP spa,PRO
+uscite,161,ENTI LOCALI PROD. DI SERV. ECON. E REGOLAZ. ATTIVITA' ECON.,STA
+uscite,1611,Interessi passivi ad enti del settore pubblico per finanziamenti a breve,PRO
+uscite,1612,Interessi passivi ad enti del settore pubblico per finanziamenti a medio-lungo,PRO
+uscite,1613,Interessi passivi ad enti del settore pubblico per anticipazioni,PRO
+uscite,162,ALTRI ENTI LOCALI,STA
+uscite,1621,Interessi passivi ad altri soggetti per finanziamenti a breve,PRO
+uscite,1622,Interessi passivi ad altri soggetti per finanziamenti a medio-lungo,PRO
+uscite,1623,Interessi passivi ad altri soggetti per anticipazioni,PRO
+uscite,1624,Interessi passivi ad altri soggetti per depositi,PRO
+uscite,1625,Interessi passivi ad altri soggetti per oneri derivanti da operazioni di cartolarizzazione,PRO
+uscite,1626,Interessi passivi  per operazioni in derivati,PRO
+uscite,163,UNIVERSITA'  STATALI,STA
+uscite,1631,Trasferimenti correnti a famiglie per assistenza sanitaria erogata direttamente dalla Regione,SP8
+uscite,1632,Trasferimenti correnti a famiglie,SP8
+uscite,1633,Trasferimenti correnti a istituzioni sociali private per assistenza sociale,SP8
+uscite,1634,Trasferimenti correnti a istituzioni sociali private per fini diversi dal sociale,SP8
+uscite,1636,Trasferimenti correnti ad enti privati produttori di servizi sanitari e assistenziali,SP8
+uscite,164,ENTI DI PREVIDENZA E ASSISTENZA SOCIALE,STA
+uscite,165,PRESTAZIONI DI ASSISTENZA SOCIALE IN DENARO VERSO FAMIGLIE,STA
+uscite,166,ALTRE PRESTAZIONI SOCIALI IN DENARO VERSO FAMIGLIE,STA
+uscite,167,TRASF. DI ASSISTENZA SOCIALE IN NATURA VERSO FAMIGLIE,STA
+uscite,168,ALTRE PRESTAZIONI SOCIALI IN NATURA VERSO FAMIGLIE,STA
+uscite,169,ALTRI TRASFERIMENTI A FAMIGLIE,STA
+uscite,1699,"Altri interessi passivi e oneri finanziari diversi, inclusi interessi di mora",PRO
+uscite,170,ALTRI TRASFERIMENTI A ISTITUZIONI SOCIALI PRIVATE,STA
+uscite,1701,IRAP,PRO
+uscite,171,CONTRIBUTI ALLE IMPORTAZIONI,STA
+uscite,1711,Imposte sul patrimonio,PRO
+uscite,1712,Imposte sul registro,PRO
+uscite,1713,I.V.A.,PRO
+uscite,1714,Tassa di rimozione rifiuti solidi urbani,PRO
+uscite,1715,Valori bollati,PRO
+uscite,1716,Altri tributi,PRO
+uscite,172,ALTRI CONTRIBUTI AI PRODOTTI,STA
+uscite,1721,Interessi passivi a Cassa depositi e prestiti a carico della Regione gestione tesoro,SP8
+uscite,1722,Interessi passivi a Cassa depositi e prestiti a carico della Regione gestione CDP spa,SP8
+uscite,173,CONTRIBUTI IN CONTO INTERESSE,STA
+uscite,1731,Interessi passivi ad altri soggetti a carico dello Stato per finanziamenti a breve,SP8
+uscite,1732,Interessi passivi ad altri soggetti a carico dello Stato per finanziamenti a medio-lungo,SP8
+uscite,174,ALTRI CONTRIBUTI ALLA PRODUZIONE,STA
+uscite,1741,Interessi passivi ad altri soggetti a carico della Regione per finanziamenti a breve,SP8
+uscite,1742,Interessi passivi ad altri soggetti a carico della Regione per finanziamenti a medio-lungo,SP8
+uscite,175,ALTRI TRASFERIMENTI ALLE IMPRESE,STA
+uscite,1750,Interessi passivi ed oneri finanziari per anticipazioni,SP8
+uscite,176,UNIONE EUROPEA,STA
+uscite,1760,Interessi passivi ed oneri finanziari per operazioni in derivati,SP8
+uscite,177,RISORSE PROPRIE UNIONE EUROPEA,STA
+uscite,1770,Oneri derivanti da operazioni di cartolarizzazione,SP8
+uscite,178,ALTRI TRASFERIMENTI ALL'ESTERO,STA
+uscite,179,AGENZIE,STA
+uscite,180,AUTORITA',STA
+uscite,1801,Ripiano perdite in aziende di pubblici servizi,PRO
+uscite,1802,Altri oneri  straordinari della gestione corrente,PRO
+uscite,1803,Transazioni (esclusa obbligazione principale),PRO
+uscite,1804,Oneri da sentenze sfavorevoli (esclusa obbligazione principale),PRO
+uscite,1805,Indennizzi danni recati dalla fauna selvatica,PRO
+uscite,1806,Indennizzi mancati tagli e pascoli,PRO
+uscite,1807,Restituzione di tributi ai contribuenti,PRO
+uscite,1808,Rimborso di tributi allo Stato,PRO
+uscite,181,ALTRI ENTI PROD. DI SERV.ECON. E REGOLAZIONE ATTIVITA' ECON.,STA
+uscite,1811,IRAP,SP8
+uscite,1812,I.V.A.,SP8
+uscite,1813,Imposte sul patrimonio,SP8
+uscite,1814,Altri tributi,SP8
+uscite,182,"ENTI PROD. DI SERVIZI ASSISTENZIALI, RICREATIVI E CULTURALI",STA
+uscite,183,ENTI DI RICERCA,STA
+uscite,184,REGIONI,STA
+uscite,185,PROVINCE E CITTA'  METROPOLITANE,STA
+uscite,186,ENTI PRODUTTORI DI SERVIZI SANITARI,STA
+uscite,187,ENTI LOCALI PROD. DI SERV. ECON. E REGOLAZIONE ATT. ECON.,STA
+uscite,188,"ENTI LOCALI PROD. DI SERVIZI ASSISTENZIALI, RICREATIVI E CU",STA
+uscite,189,UNIVERSITA'  STATALI,STA
+uscite,190,ENTI DI PREVIDENZA E DI ASSISTENZA SOCIALE,STA
+uscite,191,FAMIGLIE,STA
+uscite,1911,Ripiani perdite in aziende pubbliche,SP8
+uscite,1912,Altri oneri straordinari della gestione corrente,SP8
+uscite,1913,Oneri da contenzioso e sentenze sfavorevoli (esclusa obbligazione principale),SP8
+uscite,192,IMPRESE PRIVATE,STA
+uscite,193,IMPRESE PUBBLICHE,STA
+uscite,194,UNIONE EUROPEA,STA
+uscite,195,ALTRI TRASFERIMENTI ALL'ESTERO,STA
+uscite,196,TRASF. GESTIONI SPECIALI CASSA DD.PP. PER LE AMM. PUBBLICHE,STA
+uscite,197,RIPIANO DEBITI PREGRESSI DELLE AMMINISTRAZIONI PUBBLICHE,STA
+uscite,198,ALTRI TRASF. IN CONTO CAPITALE ALLE AMM. PUBBLICHE,STA
+uscite,199,RIPIANO DEBITI PREGRESSI DELLE IMPRESE,STA
+uscite,200,ALTRI TRASFERIMENTI IN CONTO CAPITALE ALLE IMPRESE,STA
+uscite,2001,Concessioni di crediti a province,PRO
+uscite,2002,Concessioni di crediti a citta' metropolitane,PRO
+uscite,201,RIPIANO DEBITI PREGRESSI DELLE FAM. E ISTITUZ. SOC. PRIVATE,STA
+uscite,2011,Concessioni di crediti a comuni,PRO
+uscite,2012,Concessioni di crediti a unioni di comuni,PRO
+uscite,202,SOMME NON ALTROVE CLASSIFICATE,STA
+uscite,2021,Concessioni di crediti a comunita' montane,PRO
+uscite,203,FONDI SPECIALI,STA
+uscite,2031,Concessioni di crediti a aziende sanitarie,PRO
+uscite,2032,Concessioni di crediti a aziende ospedaliere,PRO
+uscite,2033,Concessioni di crediti a IRCCS,PRO
+uscite,2034,Concessioni di crediti ai policlinici universitari,PRO
+uscite,2035,Concessioni di crediti a Istituti zooprofilattici sperimentali,PRO
+uscite,204,FONDI DI RISERVA,STA
+uscite,2041,Concessioni di crediti a aziende speciali,PRO
+uscite,2042,Concessioni di crediti a altre imprese di pubblici servizi,PRO
+uscite,205,ALTRI FONDI DA RIPARTIRE,STA
+uscite,2051,Concessioni di crediti a altri enti del settore pubblico,PRO
+uscite,206,OPERE DELL'INGEGNO,STA
+uscite,2061,Versamenti a conti bancari di deposito,PRO
+uscite,207,BREVETTI,STA
+uscite,2071,Concessioni di crediti a imprese pubbliche,PRO
+uscite,208,DIRITTI D'AUTORE,STA
+uscite,2081,Concessioni di crediti a imprese private,PRO
+uscite,209,AVVIAMENTO,STA
+uscite,2091,Concessioni di crediti a altri soggetti,PRO
+uscite,2092,Concessione di crediti a Famiglie,PRO
+uscite,2093,Concessione di crediti a Istituzioni sociali private,PRO
+uscite,210,DIRITTI REALI DI GODIMENTI,STA
+uscite,2101,Terreni,PRO
+uscite,2102,Vie di comunicazione ed infrastrutture connesse,PRO
+uscite,2103,Infrastrutture idrauliche,PRO
+uscite,2104,Materiali per la profilassi (vaccini),VSN
+uscite,2105,Materiali diagnostici prodotti chimici,SP2
+uscite,2106,Infrastrutture telematiche,PRO
+uscite,2107,Altre infrastrutture,PRO
+uscite,2108,Opere per la sistemazione del suolo,PRO
+uscite,2109,"Fabbricati civili ad uso abitativo, commerciale e istituzionale",PRO
+uscite,211,TERRENI,STA
+uscite,2110,Fabbricati industriali e costruzioni leggere,PRO
+uscite,2111,Fabbricati rurali,PRO
+uscite,2112,Opere destinate al culto,PRO
+uscite,2113,"Beni di valore culturale, storico, archeologico, ed artistico",PRO
+uscite,2114,Strade ferrate e relativi materiali d'esercizio,PRO
+uscite,2115,Impianti sportivi,PRO
+uscite,2116,Altri beni immobili,PRO
+uscite,2117,Cimiteri,PRO
+uscite,2118,Opere per la sistemazione dell'area marina,PRO
+uscite,2119,Acquisto di servizi per la stampa di pubblicazioni,SP5
+uscite,212,VIE DI COMUNICAZIONE,STA
+uscite,2120,Acquisto di servizi per la riscossione delle entrate,SP5
+uscite,2121,Spese postali e di recapito,SP5
+uscite,2122,Assicurazioni,SP5
+uscite,2123,Assistenza informatica e manutenzione software,SP5
+uscite,2124,Manutenzione ordinaria e riparazioni di immobili e loro pertinenze,SP5
+uscite,2125,Altre spese di manutenzione ordinaria e riparazioni,SP5
+uscite,2126,Spese legali,SP5
+uscite,2127,Acquisto di beni e servizi per spese di rappresentanza,SP5
+uscite,213,INFRASTRUTTURE IDRAULICHE,STA
+uscite,2130,Quote associative,SP7
+uscite,2131,Mezzi di trasporto,SP8
+uscite,2132,"Mobili, macchinari e attrezzature",SP8
+uscite,2133,Mobili e arredi,SP8
+uscite,2134,Impianti e attrezzature,SP8
+uscite,2135,Opere artistiche,SP8
+uscite,2136,Materiale bibliografico,SP8
+uscite,2137,Altri beni materiali,SP8
+uscite,2138,Beni immateriali,SP8
+uscite,214,INFRASTRUTTURE PORTUALI E AEREOPORTUALI,STA
+uscite,2140,Altre spese per attivita istituzionali,SP7
+uscite,2141,Titoli di Stato,SP8
+uscite,2142,Altri titoli,SP8
+uscite,215,OPERE PER LA SISTEMAZIONE DEL SUOLO,STA
+uscite,216,"FABBRICATI CIVILI AD USO ABITATIVO, COMMERCIALE E GOVERNATIV",STA
+uscite,217,FABBRICATI INDUSTRIALI E COSTRUZIONI LEGGERE,STA
+uscite,218,FABBRICATI MILITARI,STA
+uscite,219,FABBRICATI RURALI,STA
+uscite,2198,Altri acquisti di beni sanitari,VSN
+uscite,2199,Acquisto di beni sanitari derivante da sopravvenienze,VSN
+uscite,220,OPERE DESTINATE AL CULTO,STA
+uscite,2201,ESPROPRI E SERVITU' ONEROSE,PRO
+uscite,2202,"Materiali di guardaroba, di pulizia e di convivenza in genere",VSN
+uscite,2203,"Combustibili, carburanti e lubrificanti",VSN
+uscite,2204,Supporti informatici e cancelleria,VSN
+uscite,2205,"Pubblicazioni, giornali e riviste",VSN
+uscite,2206,Acquisto di materiali per la manutenzione,VSN
+uscite,2207,Acquisto di beni non sanitari da altre strutture sanitarie,VSN
+uscite,2208,Trasferimenti correnti a Unioni di Comuni,SP4
+uscite,2209,Trasferimenti correnti a Aziende sanitarie,SP4
+uscite,221,"BENI DI VALORE CULTURALE, STORICO, ARCHEOLOGICO ED ARTISTICO",STA
+uscite,2210,Trasferimenti correnti a Aziende ospedaliere,SP4
+uscite,2211,Trasferimenti correnti a Aziende ospedaliero-universitarie,SP4
+uscite,2212,Trasferimenti correnti a Istituti di ricovero e cura a carattere scientifico pubblici (IRCCS),SP4
+uscite,2213,Trasferimenti correnti a Istituti Zooprofilattici,SP4
+uscite,2214,Trasferimenti correnti a altri Enti di ricerca,SP4
+uscite,2215,Trasferimenti correnti a Camere di commercio,SP4
+uscite,2216,Trasferimenti correnti a Autorita' portuali,SP4
+uscite,2217,Trasferimenti correnti a Aziende di promozione turistica,SP4
+uscite,2218,Trasferimenti correnti ad Universita',SP4
+uscite,2219,Trasferimenti correnti ad Enti Parco Nazionali,SP4
+uscite,222,STRADE FERRATE E RELATIVI MARERIALI D'ESERCIZIO,STA
+uscite,2220,Trasferimenti correnti a Enti Parco,SP6
+uscite,2221,Trasferimenti correnti ad altre Pubbliche Amministrazioni centrali,SP6
+uscite,2222,Trasferimenti correnti ad altre Pubbliche Amministrazioni locali,SP6
+uscite,2223,Organizzazione manifestazioni e convegni,SP7
+uscite,2224,Spese postali,SP7
+uscite,2225,Assicurazioni,SP7
+uscite,2226,Acquisto di servizi per spese di rappresentanza,SP7
+uscite,2227,Assistenza informatica e manutenzione software,SP7
+uscite,2228,Spese per liti (patrocinio legale),SP7
+uscite,2229,Smaltimento rifiuti nocivi,SP7
+uscite,223,IMPIANTI SPORTIVI,STA
+uscite,2230,Altre spese per servizi,SP7
+uscite,2231,Spese per le pubblicazioni dell'Ateneo,SP7
+uscite,2232,Spesa corrente per brevetti,SP7
+uscite,2233,Trasferimenti in conto capitale a Citta metropolitane,SP8
+uscite,2234,Trasferimenti in conto capitale a Comuni,SP8
+uscite,2235,Trasferimenti in conto capitale a Unioni di comuni,SP8
+uscite,2236,Trasferimenti in conto capitale a Comunita montane,SP8
+uscite,2237,Trasferimenti in conto capitale ad Aziende sanitarie,SP8
+uscite,2238,Trasferimenti in conto capitale ad Aziende ospedaliere,SP8
+uscite,2239,Trasferimenti in conto capitale a IRCCS pubblici,SP8
+uscite,224,MEZZI DI TRASPORTO STRADALI LEGGERI,STA
+uscite,2240,Trasferimenti in conto capitale a Enti di ricerca delle Amministrazioni locali,SP8
+uscite,2241,Trasferimenti in conto capitale a Camere di Commercio,SP8
+uscite,2242,Trasferimenti in conto capitale a Autorita portuali,SP8
+uscite,2243,Trasferimenti in conto capitale ad Aziende di promozione turistica,SP8
+uscite,2244,Trasferimenti in conto capitale a Universita,SP8
+uscite,2245,Trasferimenti in conto capitale a Enti Parco Nazionali,SP8
+uscite,2246,Trasferimenti in conto capitale a ARPA,SP8
+uscite,2247,Trasferimenti in conto capitale a Enti e agenzie regionali,SP8
+uscite,2248,Trasferimenti in conto capitale ad Organismi regionali interni,SP8
+uscite,2249,Trasferimenti in conto capitale ad altri Enti delle Amministrazioni locali,SP8
+uscite,225,MEZZI DI TRASPORTO STRADALI PESANTI,STA
+uscite,2250,Trasferimenti in conto capitale a Istituti Zooprofilattici Sperimentali,SP8
+uscite,2251,Trasferimenti in conto capitale a Policlinici Universitari,SP8
+uscite,2252,Trasferimenti in conto capitale a Enti per il diritto allo studio,SP8
+uscite,2253,Trasferimenti in conto capitale ad altre Regioni e Province autonome - Risorse UE,SP8
+uscite,2254,Trasferimenti in conto capitale interni per la contabilizzazione di economie di spesa,SP8
+uscite,226,MEZZI DI TRASPORTO AEREI,STA
+uscite,227,MEZZI DI TRASPORTO MARITTIMI,STA
+uscite,228,MACCHINARI PER UFFICIO,STA
+uscite,2289,Trasferimenti correnti ad altre Pubbliche Amministrazioni,SP4
+uscite,229,MOBILI E ARREDI PER UFFICIO,STA
+uscite,2291,Trasferimenti correnti all'Unione europea,SP4
+uscite,2292,Trasferimenti correnti ad altri Organismi internazionali,SP4
+uscite,2293,Trasferimenti correnti ad Imprese pubbliche,SP4
+uscite,2294,Trasferimenti correnti ad Imprese private,SP4
+uscite,2295,Trasferimenti correnti ad Istituzioni sociali private,SP4
+uscite,2296,Trasferimenti correnti a Famiglie,SP4
+uscite,2298,Altri beni non sanitari,VSN
+uscite,2299,Acquisto di beni non sanitari derivante da sopravvenienze,VSN
+uscite,230,MOBILI E ARREDI PER ALLOGGI E PERTINENZE,STA
+uscite,2301,ACQUISTO DI BENI SPECIFICI PER REALIZZAZIONI IN ECONOMIA,PRO
+uscite,2302,Interessi passivi a Cassa Depositi e Prestiti - gestione Cassa Depositi e Prestiti spa,SP4
+uscite,2303,Interessi passivi a Cassa Depositi e Prestiti - gestione CDP spa,SP6
+uscite,2304,Interessi passivi ad altri soggetti per finanziamenti a breve,SP4
+uscite,2305,Interessi passivi ad altri soggetti per finanziamenti a medio - lungo,SP4
+uscite,2306,Interessi passivi ad altri soggetti per anticipazioni,SP4
+uscite,231,MOBILI E ARREDI PER LOCALI AD USO SPECIFICO,STA
+uscite,2311,Utenze e canoni per telefonia fissa,SP7
+uscite,2312,Utenze e canoni per  telefonia mobile,SP7
+uscite,2313,Utenze e canoni per reti di trasmissione,SP7
+uscite,2314,Utenze e canoni per energia elettrica,SP7
+uscite,2315,Utenze e canoni per acqua,SP7
+uscite,2316,Utenze e canoni per gas,SP7
+uscite,2317,Altre Utenze e canoni,SP7
+uscite,232,IMPIANTI ED ATTREZZATURE,STA
+uscite,2323,Trasferimenti in conto capitale ad imprese private (escluse le imprese produttrici di servizi sanitari e assistenziali),SP8
+uscite,2324,Trasferimenti in conto capitale a imprese pubbliche,SP8
+uscite,2325,Trasferimenti in conto capitale a imprese produttrici di servizi sanitari e assistenziali,SP8
+uscite,233,HARDWARE,STA
+uscite,2331,Trasferimenti in conto capitale a famiglie,SP8
+uscite,2332,Trasferimenti in conto capitale ad istituzioni sociali private,SP8
+uscite,2334,Trasferimenti in conto capitale a enti privati produttori di servizi sanitari e assistenziali,SP8
+uscite,235,ARMI LEGGERE,STA
+uscite,236,ARMI PESANTI,STA
+uscite,237,MEZZI TERRESTRI DA GUERRA,STA
+uscite,238,MEZZI AEREI DA GUERRA,STA
+uscite,239,MEZZI NAVALI DA GUERRA,STA
+uscite,2391,Oneri finanziari derivanti da operazioni di cartolarizzazione,SP4
+uscite,2392,Oneri finanziari per operazioni in derivati,SP4
+uscite,2393,Commissioni bancarie ed intermediazioni,SP4
+uscite,2401,UTILIZZO DI BENI DI TERZI PER REALIZZAZIONI IN ECONOMIA,PRO
+uscite,2402,IRES,SP4
+uscite,2403,I.V.A.,SP4
+uscite,2404,"I.V.A. ""interna""",SP4
+uscite,2405,"Tributi ""interni""",SP4
+uscite,2406,Altri tributi,SP4
+uscite,241,MATERIALE BIBLIOGRAFICO,STA
+uscite,2410,Pulizia,SP7
+uscite,2412,Partecipazioni azionarie e conferimenti di capitale in imprese private,SP8
+uscite,2413,Partecipazioni azionarie e conferimenti di capitale in imprese pubbliche,SP8
+uscite,242,STRUMENTI MUSICALI,STA
+uscite,2420,Riscaldamento e condizionamento,SP7
+uscite,243,ANIMALI,STA
+uscite,2430,Manutenzione ordinaria e riparazioni di immobili,SP7
+uscite,244,AZ. QUOTATE DI AZ. DI PUBBLICI SERVIZI CONTROLLATE E COLL.,STA
+uscite,2440,Manutenzione ordinaria e riparazioni di apparecchiature,SP7
+uscite,245,TITOLI DI CREDITO,STA
+uscite,2450,Manutenzione ordinaria e riparazioni di automezzi,SP7
+uscite,246,CONC. DI PRESTITI A BREVE TERMINE A PROV. E CITTA' METROPOL.,STA
+uscite,2460,Altre spese di manutenzione ordinaria e riparazioni,SP7
+uscite,2470,"Servizi ausiliari, traslochi e facchinaggio",SP7
+uscite,248,RIMBORSO TITOLI A BREVE TERMINE,STA
+uscite,249,RIMBORSO FINANZIAMENTI A BREVE TERMINE,STA
+uscite,250,RIMB. QUOTA FINANZ. MEDIO-LUNGO TERMINE A CASSA DD. PP.,STA
+uscite,2501,Mezzi di trasporto,PRO
+uscite,2502,"Mobili, macchinari e attrezzature",PRO
+uscite,2503,Mobili e arredi per alloggi e pertinenze,PRO
+uscite,2504,Animali,PRO
+uscite,2505,Piante,PRO
+uscite,2506,Hardware,PRO
+uscite,2507,Acquisizione o realizzazione software,PRO
+uscite,2508,Opere artistiche,PRO
+uscite,2509,Materiale bibliografico,PRO
+uscite,251,ALTRI RIMBORSI,STA
+uscite,2510,Locazioni,SP7
+uscite,2511,Altri beni materiali,PRO
+uscite,2512,Beni immateriali,PRO
+uscite,2513,Concessioni di crediti ad Aziende sanitarie,SP8
+uscite,2514,Concessioni di crediti ad Aziende ospedaliere,SP8
+uscite,2515,Concessioni di crediti a IRCCS pubblici,SP8
+uscite,2516,Concessioni di crediti a Enti e agenzie regionali,SP8
+uscite,2517,Concessioni di crediti a Organismi regionali interni,SP8
+uscite,2518,Concessioni di crediti ad altri Enti delle Amministrazioni pubbliche,SP8
+uscite,2519,Concessioni di crediti ad Enti di ricerca,SP8
+uscite,252,RESTITUZIONE DEPOSITI CAUZIONALI,STA
+uscite,2520,Noleggi e spese accessorie,SP7
+uscite,2523,Concessioni di crediti ad imprese private,SP8
+uscite,2524,Concessioni di crediti ad imprese pubbliche,SP8
+uscite,253,RESTITUZIONE DEPOSITI PER SPESE CONTRATTUALI,STA
+uscite,2530,Acquisizione di titoli di Stato e altri titoli pubblici,PRO
+uscite,2531,altri titoli,PRO
+uscite,2540,Licenze software,SP7
+uscite,2550,Concessioni di crediti  ad altri,SP8
+uscite,257,RIMBORSO ANTICIPAZIONI DI CASSA,STA
+uscite,259,MANUTENZIONE STRAORDINARIA DI VIE DI COMUNICAZIONE,STA
+uscite,260,MANUTENZIONE STRAORDINARIA DI INFRASTRUTTURE IDRAULICHE,STA
+uscite,2601,INCARICHI PROFESSIONALI ESTERNI,PRO
+uscite,2602,Oneri vari straordinari,SP4
+uscite,261,MANUT. STRAORD. DI INFRASTRUTTURE PORTUALI ED AEREOPORTUALI,STA
+uscite,262,MANUT. STRAORDINARIA DI OPERE PER LA SISTEMAZIONE SUOLO,STA
+uscite,263,"MANUT. STRAORD. DI FABBR. CIVILI USO ABITATIVO, COMM. E GOVE",STA
+uscite,2630,Fondo di riserva per la reiscrizione residui perenti conto capitale,SP8
+uscite,264,MANUT. STRAORD. FABBRICATI IND. E COSTRUZIONI LEGGERE,STA
+uscite,265,MANUTENZIONE STRAORDINARIA DI FABBRICATI MILITARI,STA
+uscite,266,MANUTENZIONE STRAORDINARIA FABBRICATI RURALI,STA
+uscite,267,MANUTENZIONE STRAORDINARIA DI OPERE DESTINATE AL CULTO,STA
+uscite,268,"MANUT. STRAORD. BENI DI VALORE CULTURALE, STORICO, ARCHEOLOG",STA
+uscite,269,MANUT. STRAORD. BENI DI STRADE FERRATE E RELATIVI MATERIALI,STA
+uscite,2699,Altre spese correnti non classificabili,SP4
+uscite,270,MANUT. STRAORD. BENI DI IMPIANTI SPORTIVI,STA
+uscite,2701,Trasferimenti in conto capitale a Regione/Provincia autonoma,PRO
+uscite,271,MANUT. STRAORD. DI MEZZI DI TRASPORTO STRADALI PESANTI,STA
+uscite,2710,Incarichi professionali esterni,SP8
+uscite,2711,Trasferimenti in conto capitale a province,PRO
+uscite,2712,Trasferimenti in conto capitale a citta metropolitane,PRO
+uscite,272,MANUT. STRAORD. DI MEZZI DI TRASPORTO AEREI,STA
+uscite,2720,Fondi incentivanti il personale (legge Merloni),SP8
+uscite,2721,Trasferimenti in conto capitale a comuni,PRO
+uscite,2722,Trasferimenti in conto capitale a unioni di comuni,PRO
+uscite,273,MANUT. STRAORD. DI MEZZI DI TRASPORTO MARITTIMI,STA
+uscite,2730,Manutenzione straordinaria di immobili non di proprieta' della Regione/Provincia autonoma,SP8
+uscite,2731,Trasferimenti in conto capitale a comunita montane,PRO
+uscite,274,MANUT. STRAORD. DI MOBILI E ARREDI,STA
+uscite,2741,Trasferimenti in conto capitale a aziende sanitarie,PRO
+uscite,2742,Trasferimenti in conto capitale a aziende ospedaliere,PRO
+uscite,2743,Trasferimenti in conto capitale a IRCCS,PRO
+uscite,2744,Trasferimenti in conto capitale ai policlinici universitari,PRO
+uscite,2745,Trasferimenti in conto capitale agli Istituti zooprofilattici sperimentali,PRO
+uscite,275,MANUTENZIONE STRAORDINARIA DI IMPIANTI E ATTREZZATURE,STA
+uscite,2751,Trasferimenti in conto capitale ad aziende speciali,PRO
+uscite,2752,Trasferimenti in conto capitale ad altre imprese di pubblici servizi,PRO
+uscite,276,MANUTENZIONE STRAORDINARIA DI HARDWARE,STA
+uscite,2761,Trasferimenti in conto capitale a Enti di previdenza,PRO
+uscite,2762,Trasferimenti in conto capitale a Enti di ricerca,PRO
+uscite,2763,Trasferimenti in conto capitale a Camere di commercio,PRO
+uscite,2764,Trasferimenti in conto capitale ad Autorita portuali,PRO
+uscite,2765,Trasferimenti in conto capitale ad Aziende di promozione turistica,PRO
+uscite,2766,Trasferimenti in conto capitale a Universita,PRO
+uscite,2767,Trasferimenti in conto capitale a Enti Parco Nazionali,PRO
+uscite,2768,Trasferimenti in conto capitale a ARPA,PRO
+uscite,2769,Trasferimenti in conto capitale ad altri enti del settore pubblico,PRO
+uscite,277,MANUTENZIONE STRAORDINARIA DI SOFTWARE,STA
+uscite,2770,Trasferimenti in conto capitale a Stato,PRO
+uscite,2781,Trasferimenti in conto capitale a imprese pubbliche,PRO
+uscite,2782,Trasferimenti in conto capitale a imprese private,PRO
+uscite,279,MANUTENZIONE STRAORD. DI MATERIALE BIBLIOGRAFICO,STA
+uscite,2791,Trasferimenti in conto capitale a famiglie,PRO
+uscite,2792,Trasferimenti in conto capitale a istituzioni sociali private,PRO
+uscite,2799,Trasferimenti in conto capitale ad altri,PRO
+uscite,280,MANUTENZIONE STRAORDINARIA DI STRUMENTI MUSICALI,STA
+uscite,2801,Partecipazioni azionarie in aziende di pubblici servizi,PRO
+uscite,2802,Partecipazioni azionarie in altre imprese,PRO
+uscite,2901,Conferimenti di capitali in aziende di pubblici servizi,PRO
+uscite,2902,Conferimenti di capitali in altre imprese,PRO
+uscite,3101,Rimborso anticipazioni di cassa,PRO
+uscite,3102,Acquisti di servizi sanitari per medicina di base da altre Amministrazioni pubbliche,VSN
+uscite,3103,Acquisti di servizi sanitari per medicina di base da soggetti convenzionali,VSN
+uscite,3104,Acquisti di servizi sanitari per farmaceutica da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza,VSN
+uscite,3105,Acquisti di servizi sanitari per farmaceutica da altre Amministrazioni pubbliche,VSN
+uscite,3106,Acquisti di servizi sanitari per farmaceutica da privati,VSN
+uscite,3107,Acquisti di servizi sanitari per assistenza specialistica ambulatoriale da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza,VSN
+uscite,3108,Acquisti di servizi sanitari per assistenza specialistica ambulatoriale da altre Amministrazioni pubbliche,VSN
+uscite,3109,Acquisti di servizi sanitari per assistenza specialistica ambulatoriale da privati,VSN
+uscite,3110,Acquisti di servizi sanitari per assistenza riabilitativa da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza,VSN
+uscite,3111,Acquisti di servizi sanitari per assistenza riabilitativa da altre Amministrazioni pubbliche,VSN
+uscite,3112,Acquisti di servizi sanitari per assistenza riabilitativa da privati,VSN
+uscite,3113,Acquisti di servizi sanitari per assistenza integrativa e protesica da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza,VSN
+uscite,3114,Acquisti di servizi sanitari per assistenza integrativa e protesica da altre Amministrazioni pubbliche,VSN
+uscite,3115,Acquisti di servizi sanitari per assistenza integrativa e protesica da privati,VSN
+uscite,3116,Acquisti di servizi sanitari per assistenza ospedaliera da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza,VSN
+uscite,3117,Acquisti di servizi sanitari per assistenza ospedaliera da altre Amministrazioni pubbliche,VSN
+uscite,3118,Acquisti di servizi sanitari per assistenza ospedaliera da privati,VSN
+uscite,3119,Acquisti di prestazioni di psichiatria residenziale e semiresidenziale da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza,VSN
+uscite,3120,Acquisti di prestazioni di psichiatria residenziale e semiresidenziale da altre Amministrazioni pubbliche,VSN
+uscite,3121,Acquisti di prestazioni di psichiatria residenziale e semiresidenziale da privati,VSN
+uscite,3122,Acquisti di prestazioni di distribuzione farmaci file F da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza,VSN
+uscite,3123,Acquisti di prestazioni di distribuzione farmaci file F da altre Amministrazioni pubbliche,VSN
+uscite,3124,Acquisti di prestazioni di distribuzione farmaci file F da privati,VSN
+uscite,3125,Acquisti di prestazioni termali in convenzione da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza,VSN
+uscite,3126,Acquisti di prestazioni termali in convenzione da altre Amministrazioni pubbliche,VSN
+uscite,3127,Acquisti di prestazioni termali in convenzione da privati,VSN
+uscite,3128,Acquisti di prestazioni trasporto in emergenza e urgenza da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza,VSN
+uscite,3129,Acquisti di prestazioni trasporto in emergenza e urgenza da altre Amministrazioni pubbliche,VSN
+uscite,3130,Acquisti di prestazioni trasporto in emergenza e urgenza da privati,VSN
+uscite,3131,Acquisti di prestazioni socio sanitarie a rilevanza sanitaria da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartentenza,VSN
+uscite,3132,Acquisti di prestazioni socio sanitarie a rilevanza sanitaria da altre Amministrazioni pubbliche,VSN
+uscite,3133,Acquisti di prestazioni socio sanitarie a rilevanza sanitaria da privati,VSN
+uscite,3134,"Consulenze, collaborazioni, interinale e altre prestazioni di lavoro sanitarie e sociosanitarie da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartenenza",VSN
+uscite,3135,"Consulenze, collaborazioni, interinale e altre prestazioni di lavoro sanitarie e sociosanitarie da altre Amministrazioni pubbliche",VSN
+uscite,3136,"Consulenze, collaborazioni, interinale e altre prestazioni di lavoro sanitarie e sociosanitarie da privati",VSN
+uscite,3137,Altri acquisti di servizi e prestazioni sanitarie da strutture sanitarie pubbliche della Regione/Provincia autonoma di appartentenza,VSN
+uscite,3138,Altri acquisti di servizi e prestazioni sanitarie da altre Amministrazioni pubbliche,VSN
+uscite,3140,Post dottorato,SP7
+uscite,3150,Ritenute erariali sui compensi ai medici di base in convenzione,VSN
+uscite,3151,Contributi previdenziali e assistenziali sui compensi ai medici di base in convenzione,VSN
+uscite,3152,Ritenute erariali sui compensi alle farmacie convenzionate,VSN
+uscite,3153,Ritenute erariali sui compensi ai medici specialisti ambulatoriali,VSN
+uscite,3154,Contributi previdenziali e assistenziali sui compensi ai medici specialisti ambulatoriali,VSN
+uscite,3160,Altre borse,SP7
+uscite,3198,Altri acquisti di servizi e prestazioni sanitarie da altri soggetti,VSN
+uscite,3199,Acquisti di servizi sanitari derivanti da sopravvenienze,VSN
+uscite,3201,Rimborso finanziamenti a breve termine in euro,PRO
+uscite,3202,Rimborso finanziamenti a breve termine in altre valute,PRO
+uscite,3203,"Consulenze, collaborazioni, interinale e altre prestazioni di lavoro non sanitarie da privati",VSN
+uscite,3204,Servizi ausiliari e spese di pulizia,VSN
+uscite,3205,Buoni pasto e mensa per il personale dipendente,VSN
+uscite,3206,Mensa per degenti,VSN
+uscite,3207,Riscaldamento,VSN
+uscite,3208,Utenze e canoni per telefonia e reti di trasmissione,VSN
+uscite,3209,Utenze e canoni per energia elettrica,VSN
+uscite,3210,Utenze e canoni per altri servizi,VSN
+uscite,3211,Assicurazioni,VSN
+uscite,3212,Assistenza informatica e manutenzione software,VSN
+uscite,3213,Corsi di formazione esternalizzata,VSN
+uscite,3214,Manutenzione ordinaria e riparazioni di immobili e loro pertinenze,VSN
+uscite,3215,Manutenzione ordinaria e riparazioni di mobili e macchine,SP2
+uscite,3216,Manutenzione ordinaria e riparazioni di attrezzature tecnico-scientifico sanitarie,VSN
+uscite,3217,Manutenzione ordinaria e riparazioni di automezzi,VSN
+uscite,3218,Altre spese di manutenzione ordinaria e riparazioni,VSN
+uscite,3219,Spese legali,VSN
+uscite,3220,Smaltimento rifiuti,VSN
+uscite,3221,Manutenzione e riparazione agli impianti e macchinari,VSN
+uscite,3222,Manutenzione e riparazione ai mobili e arredi,VSN
+uscite,3230,Iniziative ed attivita culturali gestite dagli studenti,SP7
+uscite,3240,Altri interventi a favore degli studenti,SP7
+uscite,3298,Acquisto di servizi non sanitari derivanti da sopravvenienze,VSN
+uscite,3299,Altre spese per servizi non sanitari,VSN
+uscite,3301,Rimborso mutui  a Cassa depositi e prestiti - gestione Tesoro,PRO
+uscite,3302,Rimborso mutui  a Cassa depositi e prestiti - gestione CDP spa,PRO
+uscite,3311,Rimborso mutui e prestiti ad enti del settore pubblico,PRO
+uscite,3312,Rimborso BOR (a carico dello Stato)  in altre valute,SP8
+uscite,3321,Rimborso di operazioni di cartolarizzazione immobiliare,PRO
+uscite,3322,Rimborso di operazioni di cartolarizzazione finanziaria,PRO
+uscite,3323,Rimborso mutui e prestiti a Banca Europea degli Investimenti (BEI),PRO
+uscite,3324,Rimborso mutui e prestiti ad altri - in euro,PRO
+uscite,3325,Rimborso mutui e prestiti ad altri - in altre valute,PRO
+uscite,3401,Rimborso di BOC/BOP in euro,PRO
+uscite,3402,Rimborso di BOC/BOP in altre valute,PRO
+uscite,341,INTERESSI SU TITOLI A MEDIO-LUNGO TERMINE,STA
+uscite,3411,Rimborso di altri titoli obbligazionari in euro,PRO
+uscite,3412,Rimborso di altri titoli obbligazionari in altre valute,PRO
+uscite,342,RESTITUZIONI DI IMPOSTE DIRETTE,STA
+uscite,3421,Rimborso di altri prestiti obbligazionari (a carico della regione) in euro,SP8
+uscite,3422,Rimborso di altri prestiti obbligazionari (a carico della regione) in altre valute,SP8
+uscite,343,RESTITUZIONE DELLE IMPOSTE INDIRETTE,STA
+uscite,344,ALTRE POSTE CORRETTIVE,STA
+uscite,345,CONC. PRESTITI A MEDIO-LUNGO TERMINE A PROV. E CITTA' METR.,STA
+uscite,346,CONC. PRESTITI A BREVE TERMINE A COMUNI ED UNIONI DI COMUNI,STA
+uscite,347,CONC. PRESTITI A MEDIO-LUNGO TERM. A COMUNI E UNIONI DI COM.,STA
+uscite,348,CONCESSIONE DI PRESTITI A BREVE TERM. A ALTRI ENTI LOCALI,STA
+uscite,349,CONC. DI PREST. A MEDIO-LUNGO TERMINE A ALTRI ENTI LOCALI,STA
+uscite,350,CONC. DI PREST. A BREVE TERM. A ENTI PRODUTT. DI SERV. SAN.,STA
+uscite,3501,Rimborso prestiti pluriennali in euro,PRO
+uscite,3502,Rimborso prestiti pluriennali in altre valute,PRO
+uscite,351,CONC. DI PREST. A MEDIO-LUNGO TERMINE A ENTI PROD.SERV. SAN.,STA
+uscite,3511,Rimborso finanziamenti a medio e lungo termine (a carico dello Stato ) da BEI,SP8
+uscite,3512,Rimborso finanziamenti a medio e lungo termine (a carico dello Stato ) in euro,SP8
+uscite,3513,Rimborso finanziamenti a medio e lungo termine (a carico dello Stato ) in altre valute,SP8
+uscite,352,CONCESSIONE DI PRESTITI A BREVE TERM. A AZIENDE SERV. PUBBL.,STA
+uscite,353,CONC. DI PREST. A MEDIO-LUNGO TERMINE A AZ. SERV. PUBBLICI,STA
+uscite,354,CONC. DI PRESTITI A BREVE TERM. A ALTRI ENTI SETT.PUBBLICO,STA
+uscite,355,CONC. PREST. A MEDIO-LUNGO TERM. AD ALTRI ENTISET T. PUBBL.,STA
+uscite,356,DEPOSITI,STA
+uscite,357,CONC. DI PRESTITI A BREVE TERMINE AD ALTRE IMPRESE,STA
+uscite,358,CONC. DI PRESTITI A MEDIO-LUNGO TERMINE AD ALTRE IMPRESE,STA
+uscite,359,CONC. DI PRESTITI A BREVE TERMINE AD ALTRI SOGGETTI,STA
+uscite,360,CONC. DI PRESTITI A MEDIO-LUNGO TERMINE AD ALTRI SOGGETTI,STA
+uscite,361,AZIONI NON QUOTATE DI AZIENDE PUBBLICI SERV. CONTR. O COLL.,STA
+uscite,3611,Rimborso finanziamenti a medio e lungo termine (a carico della Regione) da BEI,SP8
+uscite,3612,Rimborso finanziamenti a medio e lungo termine (a carico della Regione) in euro,SP8
+uscite,3613,Rimborso finanziamenti a medio e lungo termine (a carico della Regione)  in altre valute,SP8
+uscite,362,ALTRE AZIONI QUOTATE DI IMPRESE CONTROLLATE O COLLEATE.,STA
+uscite,363,ALTRE AZIONI NON QUOTATE DI IMPRESE CONTROLLATE O COLLEGATE,STA
+uscite,364,ALTRE PARTECIPAZIONI,STA
+uscite,365,RIMBORSO TITOLI A MEDIO-LUNGO TERMINE,STA
+uscite,367,RIMB. QUOTA FINANZ. A MEDIO-LUNGO TERM.ALTRI ENTI SETT.PUBB.,STA
+uscite,368,RIMB. QUOTA FINANZ. A MEDIO-LUNGO TERM. AD ALTRI SOGGETTI,STA
+uscite,369,RIMBORSI ANTICIPAZIONI DI CASSA,STA
+uscite,370,RIMBORSO DEBITI PLURIENNALI,STA
+uscite,371,COMUNI E UNIONI DI COMUNI,STA
+uscite,3711,Rimborso prestiti derivanti da operazioni di cartolarizzazioni immobiliare,SP8
+uscite,3712,Rimborso prestiti derivanti da operazioni di cartolarizzazioni finanziaria,SP8
+uscite,374,ALTRI ENTI LOCALI,STA
+uscite,375,ALTRI TRASF. IN CONTO CAPITALE A FAM. E ISTITUZ. SOC.PRIVATE,STA
+uscite,378,ONERI DA CARTOLARIZZAZIONE,STA
+uscite,379,ALTRE SOMME NON ALTROVE CLASSIFICATE,STA
+uscite,380,FONDI SPECIALI,STA
+uscite,381,FONDI DI RISERVA,STA
+uscite,3811,Rimborso altri finanziamenti a breve termine in euro,SP8
+uscite,3812,Rimborso altri finanziamenti a breve termine in altre valute,SP8
+uscite,382,ALTRI FONDI DA RIPARTIRE,STA
+uscite,384,RIMBORSO PRESTITI DA CARTOLARIZZAZIONI,STA
+uscite,386,ISTITUZIONI SOCIALI PRIVATE,STA
+uscite,388,AMMORTAMENTI DI BILANCIO DI BENI MOBILI,STA
+uscite,389,AMMORTAMENTI DI BILANCIO DI BENI IMMOBILI,STA
+uscite,390,BIGLIETTI,STA
+uscite,391,MONETE,STA
+uscite,3910,RIMBORSO ANTICIPAZIONI DI CASSA,SP8
+uscite,392,ORO MONETARIO,STA
+uscite,393,BIGLIETTI,STA
+uscite,394,MONETE,STA
+uscite,395,DEPOSITI,STA
+uscite,396,ORO MONETARIO,STA
+uscite,398,AVANZO DI GESTIONE VERSATO ALL'ERARIO,STA
+uscite,399,ONERI CONDOMINIALI,STA
+uscite,400,GLOBAL SERVICE UFFICI,STA
+uscite,401,GLOBAL SERVICE MENSE E RISTORAZIONE COLLETTIVA,STA
+uscite,402,GLOBAL SERVICE STRUTTURE COMPLESSE,STA
+uscite,403,ALTRI SERVIZI COMPLESSI,STA
+uscite,404,MEZZI DI TRASPORTO STRADALI ATTREZZATI PER USO SPECIFICO,STA
+uscite,405,SUSSIDI,STA
+uscite,406,AGENZIE FISCALI,STA
+uscite,407,COMPONENTI ACCESSORIE CONNESSE ALLA FUNZIONE,STA
+uscite,408,CONTRIBUTI E ONERI A CARICO DEL LAVORATORE,STA
+uscite,409,FUNZIONAMENTO DELLE ISTITUZIONI SCOLASTICHE,STA
+uscite,410,INCENTIVI PER L OFFERTA FORMATIVA,STA
+uscite,4101,Ritenute previdenziali e assistenziali al personale,PRO
+uscite,4102,Contributi e trasferimenti a province,VSN
+uscite,4103,Contributi e trasferimenti a citta' metropolitane,VSN
+uscite,4104,Contributi e trasferimenti a comuni,VSN
+uscite,4105,Contributi e trasferimenti a unioni di comuni,VSN
+uscite,4106,Contributi e trasferimenti a comunita' montane,VSN
+uscite,4107,Contributi e trasferimenti ad aziende sanitarie,VSN
+uscite,4108,Contributi e trasferimenti ad aziende ospedaliere,VSN
+uscite,4109,Contributi e trasferimenti a policlinici universitari,VSN
+uscite,411,ALTRI COMPENSI,STA
+uscite,4110,Contributi e trasferimenti ad IRCCS pubblici - Fondazioni IRCCS,VSN
+uscite,4111,Contributi e trasferimenti a Istituti Zooprofilattici sperimentali,VSN
+uscite,4112,Contributi e trasferimenti a Enti di previdenza,VSN
+uscite,4113,Contributi e trasferimenti a Enti di ricerca,VSN
+uscite,4114,Contributi e trasferimenti a Camere di commercio,VSN
+uscite,4115,Contributi e trasferimenti a Autorita' portuali,VSN
+uscite,4116,Contributi e trasferimenti a Agenzie regionali,SP2
+uscite,4117,Contributi e trasferimenti a Universita',VSN
+uscite,4118,Contributi e trasferimenti a Enti Parco Nazionali,VSN
+uscite,4119,Contributi e trasferimenti a ARPA,VSN
+uscite,412,MONETAZIONE METALLICA,STA
+uscite,4120,Contributi e trasferimenti a enti regionali,VSN
+uscite,4121,Interessi passivi ad altri soggetti per finanziamenti a breve,SP7
+uscite,4122,Interessi passivi ad altri soggetti per finanziamenti a medio-lungo,SP7
+uscite,4123,Interessi passivi ad altri soggetti per anticipazioni,SP7
+uscite,4124,Oneri finanziari derivanti da operazioni di cartolarizzazione,SP7
+uscite,4125,Oneri finanziari per operazioni in derivati,SP7
+uscite,413,MANUTENZIONE ORDINARIA DI ARMI LEGGERE E PESANTI,STA
+uscite,414,MANUTENZIONE ORDINARIA DI MEZZI TERR. PER LA DIFESA,STA
+uscite,415,MANUTENZIONE ORDINARIA DI MEZZI AEREI PER LA DIF,STA
+uscite,416,MANUTENZIONE ORDINARIA DI MEZZI NAVALI PER LA DIF,STA
+uscite,417,SERVIZI PER TRASFERTE IN ITALIA PER PERSONALE ESTERNO,STA
+uscite,418,SERVIZI PER TRASFERTE ALL ESTERO PER PERSONALE ESTERNO,STA
+uscite,419,COMPENSI PER COLLABORATORI A TEMPO DETERMINATO,STA
+uscite,4198,Contributi e trasferimenti ad altre Amministrazioni Pubbliche,VSN
+uscite,4199,Contributi e trasferimenti ad Amministrazioni Pubbliche derivanti da sopravvenienze,VSN
+uscite,420,AGGI DI RISCOSSIONE,STA
+uscite,4200,"COMMISSIONI BANCARIE, INTERMEDIAZIONI ED ALTRI ONERI FINANZIARI",SP7
+uscite,4201,Ritenute erariali,PRO
+uscite,4202,Contributi e trasferimenti a famiglie,VSN
+uscite,4203,Contributi e trasferimenti a istituzioni sociali private,VSN
+uscite,4204,Contributi a societa' partecipate e/o soggetti privati dipendenti dalla Regione,VSN
+uscite,4205,Contributi a societa' partecipate e/o soggetti privati dipendenti  dall'azienda,VSN
+uscite,421,CANONI DI AFFITTO,STA
+uscite,4210,VERSAMENTI AI CONTI CORRENTI DELLA TESORERIA STATALE,SP8
+uscite,422,INTERESSI PASSIVI PER RITARDATI PAGAMENTI,STA
+uscite,4220,VERSAMENTI AL CONTO CORRENTE BANCARIO DELLA GESTIONE SANITARIA,SP8
+uscite,423,MANUTENZIONE STRAORD. FABB.CIV. USO COMM.E GOVERN,STA
+uscite,4230,VERSAMENTI AL CONTO CORRENTE BANCARIO DELLA GESTIONE ORDINARIA,SP8
+uscite,424,PARTECIPAZIONE AD ORGANISMI INTERNAZIONALI,STA
+uscite,425,MANUTENZIONE STRAORD. MEZZI TRASP. STR.ATTR. USO S,STA
+uscite,426,FABBRICATI CIVILI AD USO COMMERCIALE E GOVERNATIVO,STA
+uscite,428,ALTRI INVESTIMENTI,STA
+uscite,429,TRASF. AD ENTI PREV.IN RELAZIONE AD OPERAZ.DI CART,STA
+uscite,4299,Contributi e trasferimenti a soggetti privati derivanti da sopravvenienze,VSN
+uscite,430,ALTRI COMPENSI AL PERSONALE DELLE ISTIT. SCOLAST,STA
+uscite,4301,Altre ritenute al personale per conto di terzi,PRO
+uscite,4304,Interessi passivi per anticipazioni di cassa,SP5
+uscite,4305,Interessi su mutui,SP5
+uscite,4306,Interessi passivi v/fornitori,SP5
+uscite,431,UNIVERSITA' NON STATALI,STA
+uscite,4311,Irap per il personale docente e  ricercatori a tempo indeterminato,SP7
+uscite,4312,Irap per i dirigenti a tempo indeterminato,SP7
+uscite,4313,Irap per il personale tecnico-amministrativo a tempo indeterminato,SP7
+uscite,4314,Irap per i collaboratori ed esperti linguistici di madre lingua a tempo indeterminato,SP7
+uscite,4315,Irap per le supplenze e affidamenti del personale docente e dei ricercatori,SP7
+uscite,4316,Irap per i docenti a contratto,SP7
+uscite,4317,Irap per i direttori amministrativi,SP7
+uscite,4318,Irap per i dirigenti a tempo determinato,SP7
+uscite,4319,Irap per il personale tecnico amministrativo a tempo determinato,SP7
+uscite,432,COMPENSI AL PERSONALE CON CONTRATTO DI LAVORO A TEMPO DETER,STA
+uscite,4320,Irap per i collaboratori ed esperti linguistici di madre lingua a tempo determinato,SP7
+uscite,4321,Irap sull'attivita commerciale,SP7
+uscite,4322,Irap per i ricercatori a tempo determinato,SP7
+uscite,4331,Imposte sul reddito,SP7
+uscite,4332,Imposte sul patrimonio,SP7
+uscite,4333,Imposte sul registro,SP7
+uscite,4334,I.V.A.,SP7
+uscite,4335,Tassa di rimozione rifiuti solidi urbani,SP7
+uscite,4336,Valori bollati,SP7
+uscite,4337,Altri tributi,SP7
+uscite,4399,Altri oneri finanziari,SP5
+uscite,4401,Restituzione di depositi cauzionali,PRO
+uscite,4402,IRES,SP5
+uscite,4403,I.V.A.,SP5
+uscite,4405,ICI,SP5
+uscite,4499,Altri tributi,SP5
+uscite,4502,Spese per consultazioni elettorali a carico di altre amministrazioni,PRO
+uscite,4503,Altre spese per servizi per conto di terzi,PRO
+uscite,4504,Indennita' e rimborso spese per il Presidente,SP5
+uscite,4505,Indennita' e rimborso spese per Collegio dei revisori,SP5
+uscite,4506,Indennita' e rimborso spese per il Nucleo di valutazione,SP5
+uscite,4507,Commissioni e Comitati,SP5
+uscite,4508,Borse di studio,SP5
+uscite,4509,Ritenute erariali su indennita' a organi istituzionali e altri compensi,SP5
+uscite,4510,Contributi previdenziali ed assistenziali su indennita' a organi istituzionali e altri compensi,SP5
+uscite,4511,Altre ritenute per conto di terzi su indennita' a organi istituzionali e altri compensi,SP5
+uscite,4512,Ritenute previdenziali ed assistenziali a carico degli organi istituzionali,SP5
+uscite,4513,Altri oneri della gestione corrente,SP5
+uscite,4601,Anticipazione di fondi per il servizio economato,PRO
+uscite,4701,Depositi per spese contrattuali,PRO
+uscite,4798,Utilizzo incassi vincolati ai sensi dell'art. 195 del TUEL,PRO
+uscite,4799,Destinazione incassi liberi al  reintegro incassi vincolati ai sensi dell'art. 195 del TUEL,PRO
+uscite,5101,"Concorsi, recuperi e rimborsi ad Amministrazioni Pubbliche",VSN
+uscite,5102,Pagamenti IVA ai fornitori per IVA detraibile,VSN
+uscite,5103,"Altri concorsi, recuperi e rimborsi a soggetti privati",VSN
+uscite,5104,Materiale bibliografico,SP4
+uscite,5105,Diritti reali,SP4
+uscite,5106,Beni immateriali,SP4
+uscite,5107,Fabbricati industriali e costruzioni leggere,SP6
+uscite,5108,Fabbricati rurali,SP6
+uscite,5109,Opere destinate al culto,SP6
+uscite,5110,"Beni di valore culturale, storico, archeologico e artistico",SP6
+uscite,5111,Materiale bibliografico,SP6
+uscite,5112,Diritti reali,SP6
+uscite,5113,Beni immateriali,SP6
+uscite,5120,Oneri da contenzioso e sentenze sfavorevoli (esclusa obbligazione principale),SP7
+uscite,5130,Oneri vari straordinari,SP7
+uscite,5140,Altre spese correnti  non classificabili,SP7
+uscite,5149,Altri beni materiali,SP5
+uscite,5151,Immobilizzazioni immateriali,SP5
+uscite,5152,Hardware,SP5
+uscite,5155,Acquisizione o realizzazione software,SP5
+uscite,5157,Licenze d'uso,SP5
+uscite,5199,Acquisizione di altri beni immobili,SP4
+uscite,5201,Noleggi,VSN
+uscite,5202,Locazioni,VSN
+uscite,5203,Leasing operativo,VSN
+uscite,5204,Leasing finanziario,VSN
+uscite,5205,Licenze software,VSN
+uscite,5206,Altre forme di godimento di beni di terzi,VSN
+uscite,5207,Piante,SP6
+uscite,5209,Altre immobilizzazioni tecniche,SP4
+uscite,5299,Altri titoli,SP5
+uscite,5301,Interessi passivi ad Amministrazioni pubbliche,VSN
+uscite,5302,Interessi passivi a Cassa depositi e prestiti - gestione Tesoro,VSN
+uscite,5303,Interessi passivi a Cassa depositi e prestiti - gestione CDP spa,VSN
+uscite,5304,Interessi passivi per anticipazioni di cassa,VSN
+uscite,5305,Interessi su mutui,VSN
+uscite,5306,Interessi passivi v/fornitori,VSN
+uscite,5307,Oneri derivanti da operazioni di cartolarizzazione,VSN
+uscite,5308,Altri oneri finanziari,VSN
+uscite,5398,Altre partecipazioni nazionali,SP4
+uscite,5399,Partecipazioni estere,SP4
+uscite,5401,IRAP,VSN
+uscite,5402,IRES,VSN
+uscite,5403,Concessioni di crediti e anticipazioni a Citta' metropolitane,SP4
+uscite,5404,IVA,VSN
+uscite,5405,Concessioni di crediti e anticipazioni a Unioni di comuni,SP4
+uscite,5406,Concessioni di crediti e anticipazioni a Comunita' montane,SP4
+uscite,5407,Concessioni di crediti e anticipazioni a Aziende sanitarie,SP4
+uscite,5408,Concessioni di crediti e anticipazioni a Aziende ospedaliere,SP4
+uscite,5409,Concessioni di crediti e anticipazioni a Aziende ospedaliero-universitarie,SP4
+uscite,5410,Concessioni di crediti e anticipazioni a Istituti di ricovero e cura a carattere scientifico pubblici (IRCCS),SP4
+uscite,5411,Concessioni di crediti e anticipazioni a Istituti zooprofilattici sperimentali,SP4
+uscite,5412,Concessioni di crediti e anticipazioni a altri Enti di ricerca,SP4
+uscite,5413,Concessioni di crediti e anticipazioni ad altri Enti di ricerca locali,SP6
+uscite,5414,Concessioni di crediti e anticipazioni ad altri Enti Parco,SP6
+uscite,5488,Concessioni di crediti e anticipazioni ad altre Amministrazioni Pubbliche centrali,SP6
+uscite,5489,Concessioni di crediti e anticipazioni a altre Amministrazioni pubbliche,SP4
+uscite,5491,Concessioni di crediti e anticipazioni a imprese pubbliche,SP4
+uscite,5492,Concessioni di crediti e anticipazioni a imprese private,SP4
+uscite,5493,Concessioni di crediti e anticipazioni a imprese private,SP6
+uscite,5494,Concessioni di crediti e anticipazioni a Famiglie,SP6
+uscite,5499,Altri tributi,VSN
+uscite,5501,Costituzione di fondi per il servizio economato in contanti,VSN
+uscite,5502,Acquisti di beni e servizi con i fondi economali,VSN
+uscite,5503,"Indennita', rimborso spese ed oneri sociali per gli organi direttivi e Collegio sindacale",VSN
+uscite,5504,Commissioni e Comitati,VSN
+uscite,5505,Borse di studio,VSN
+uscite,5506,Ritenute erariali su indennita' a organi istituzionali e altri compensi,VSN
+uscite,5507,Contributi previdenziali e assistenziali su indennita' a organi istituzionali e altri compensi,VSN
+uscite,5508,Premi di operosita' medici SUMAI,VSN
+uscite,5509,Altre ritenute per conto di terzi su indennita' a organi istituzionali e altri compensi,VSN
+uscite,5510,Ritenute previdenziali ed assistenziali a carico degli organi istituzionali,VSN
+uscite,5597,Risarcimenti danni autoassicurati,VSN
+uscite,5598,Altri oneri della gestione corrente,VSN
+uscite,5599,Altre spese correnti derivanti da sopravvenienze,VSN
+uscite,5601,Trasferimenti per investimenti allo Stato,SP4
+uscite,5602,Trasferimenti per investimenti a Enti di previdenza,SP4
+uscite,5603,Trasferimenti per investimenti alle Regioni,SP4
+uscite,5604,Trasferimenti per investimenti a Comuni,SP4
+uscite,5605,Trasferimenti per investimenti a Province,SP4
+uscite,5606,Trasferimenti per investimenti a Citta' Metropolitane,SP4
+uscite,5607,Trasferimenti per investimenti a Comunita' montane,SP4
+uscite,5608,Trasferimenti per investimenti a Unioni di Comuni,SP4
+uscite,5609,Trasferimenti per investimenti a Aziende sanitarie,SP4
+uscite,5610,Trasferimenti per investimenti a Aziende ospedaliere,SP4
+uscite,5611,Trasferimenti per investimenti a Aziende ospedaliero-universitarie,SP4
+uscite,5612,Trasferimenti per investimenti a Istituti di ricovero e cura a carattere scientifico (IRCCS) pubblici,SP4
+uscite,5613,Trasferimenti per investimenti a Istituti Zooprofilattici,SP4
+uscite,5614,Trasferimenti per investimenti a altri Enti di ricerca,SP4
+uscite,5615,Trasferimenti per investimenti a Camere di commercio,SP4
+uscite,5616,Trasferimenti per investimenti a Autorita' portuali,SP4
+uscite,5617,Trasferimenti per investimenti a Aziende di promozione turistica,SP4
+uscite,5618,Trasferimenti per investimenti ad Universita',SP4
+uscite,5619,Trasferimenti per investimenti ad Enti Parco Nazionali,SP4
+uscite,5620,Trasferimenti per investimenti a Enti Parco,SP6
+uscite,5689,Trasferimenti per investimenti ad altre Pubbliche Amministrazioni,SP4
+uscite,5690,Trasferimenti per investimenti a Pubbliche Amministrazioni locali,SP6
+uscite,5691,Trasferimenti per investimenti all'Unione europea,SP4
+uscite,5692,Trasferimenti per investimenti ad altri Organismi internazionali,SP4
+uscite,5693,Trasferimenti per investimenti ad Imprese pubbliche,SP4
+uscite,5694,Trasferimenti per investimenti ad Imprese private,SP4
+uscite,5695,Trasferimenti per investimenti ad Istituzioni sociali private,SP4
+uscite,5696,Trasferimenti per investimenti a Famiglie,SP4
+uscite,6101,Terreni e giacimenti,VSN
+uscite,6102,Fabbricati,VSN
+uscite,6103,Impianti e macchinari,VSN
+uscite,6104,Attrezzature sanitarie e scientifiche,VSN
+uscite,6105,Mobili e arredi,VSN
+uscite,6106,Automezzi,VSN
+uscite,6107,Contributi e trasferimenti per investimenti a comuni,SP5
+uscite,6108,Contributi e trasferimenti per investimenti a unioni di comuni,SP5
+uscite,6109,Contributi e trasferimenti per investimenti a comunita' montane,SP5
+uscite,6110,Contributi e trasferimenti per investimenti ad aziende sanitarie,SP5
+uscite,6111,Contributi e trasferimenti per investimenti ad aziende ospedaliere,SP5
+uscite,6112,Contributi e trasferimenti per investimenti ad altre Camere di Commercio,SP5
+uscite,6113,Contributi e trasferimenti per investimenti a unioni regionali delle Camere di Commercio,SP5
+uscite,6114,Contributi e trasferimenti per investimenti a centri esteri delle Camere di Commercio,SP5
+uscite,6115,Contributi e trasferimenti per investimenti a policlinici universitari,SP5
+uscite,6116,Contributi e trasferimenti per investimenti a IRCCS pubblici - Fondazioni IRCCS,SP5
+uscite,6117,Contributi e trasferimenti per investimenti a Istituti Zooprofilattici sperimentali,SP5
+uscite,6118,Contributi e trasferimenti per investimenti a Enti di previdenza,SP5
+uscite,6119,Contributi e trasferimenti per investimenti ad Autorita' portuali,SP5
+uscite,6120,Contributi e trasferimenti per investimenti ad Agenzie regionali,SP5
+uscite,6121,Contributi e trasferimenti per investimenti a Universita',SP5
+uscite,6122,Contributi e trasferimenti per investimenti a Enti parco,SP5
+uscite,6123,Contributi e trasferimenti per investimenti a ARPA,SP5
+uscite,6124,Contributi e trasferimenti per investimenti a Enti di ricerca locali,SP5
+uscite,6125,Trasferimenti correnti a Camere di Commercio,SP7
+uscite,6126,Trasferimenti correnti a Autorita portuali,SP7
+uscite,6127,Trasferimenti correnti a Aziende di promozione turistica,SP7
+uscite,6128,Trasferimenti correnti ad altre Universita,SP7
+uscite,6129,Trasferimenti correnti a Enti Parco Nazionali,SP7
+uscite,6132,Trasferimenti correnti al Comitato Universitario Sportivo,SP7
+uscite,6133,Trasferimenti correnti all'Organismo regionale di gestione per il diritto allo studio universitario,SP7
+uscite,6134,Trasferimenti correnti ad altre Amministrazioni Pubbliche,SP7
+uscite,6136,Trasferimenti correnti a famiglie,SP7
+uscite,6137,Trasferimenti correnti a istituzioni sociali private,SP7
+uscite,6138,Trasferimenti correnti a imprese pubbliche,SP7
+uscite,6139,Trasferimenti correnti a imprese private,SP7
+uscite,6140,Trasferimenti correnti a Aziende ospedaliere universitarie,SP7
+uscite,6141,Trasferimenti correnti a istituti zooprofilattici sperimentali,SP7
+uscite,6199,Altri beni materiali,VSN
+uscite,6200,Immobilizzazioni immateriali,VSN
+uscite,6201,Rimborsi di anticipazioni passive,SP4
+uscite,6204,Contributi e trasferimenti per investimenti ordinari a imprese,SP5
+uscite,6206,Contributi e trasferimenti per investimenti a famiglie,SP5
+uscite,6207,Contributi e trasferimenti per investimenti a istituzioni sociali private,SP5
+uscite,6208,Contributi e trasferimenti per investimenti a soggetti esteri,SP5
+uscite,6211,Trasferimenti per investimenti allo Stato,SP7
+uscite,6212,Trasferimenti per investimenti  all'Unione Europea,SP7
+uscite,6213,Trasferimenti per investimenti ad Organismi internazionali,SP7
+uscite,6214,Trasferimenti per investimenti a Regioni e Province Autonome,SP7
+uscite,6215,Trasferimenti per investimenti a Citta metropolitane,SP7
+uscite,6216,Trasferimenti per investimenti a Province,SP7
+uscite,6217,Trasferimenti per investimenti ai Comuni,SP7
+uscite,6218,Trasferimenti per investimenti a Comunita montane,SP7
+uscite,6219,Trasferimenti per investimenti a Unioni di Comuni,SP7
+uscite,6220,Trasferimenti per investimenti a Aziende sanitarie,SP7
+uscite,6221,Trasferimenti per investimenti a Aziende ospedaliere,SP7
+uscite,6222,Trasferimenti per investimenti a Istituti di ricovero e cura a carattere scientifico pubblici,SP7
+uscite,6223,Trasferimenti per investimenti a Enti di Previdenza,SP7
+uscite,6224,Trasferimenti per investimenti a Enti di ricerca,SP7
+uscite,6225,Trasferimenti per investimenti a Camere di Commercio,SP7
+uscite,6226,Trasferimenti per investimenti a Autorita portuali,SP7
+uscite,6227,Trasferimenti per investimenti a Aziende di promozione turistica,SP7
+uscite,6228,Trasferimenti per investimenti ad altre Universita,SP7
+uscite,6229,Trasferimenti per investimenti a Enti Parco Nazionali,SP7
+uscite,6232,Trasferimenti per investimenti al Comitato Universitario Sportivo,SP7
+uscite,6233,Trasferimenti per investimenti all'Organismo regionale di gestione per il diritto allo studio universitario,SP7
+uscite,6234,Trasferimenti per investimenti ad altre Amministrazioni Pubbliche,SP7
+uscite,6236,Trasferimenti per investimenti a famiglie,SP7
+uscite,6237,Trasferimenti per investimenti a istituzioni sociali private,SP7
+uscite,6238,Trasferimenti per investimenti a imprese pubbliche,SP7
+uscite,6239,Trasferimenti per investimenti a imprese private,SP7
+uscite,6240,Trasferimenti per investimenti a Aziende ospedaliere universitarie,SP7
+uscite,6241,Trasferimenti per investimenti a istituti zooprofilattici sperimentali,SP7
+uscite,6300,Trasferimenti interni correnti,SP7
+uscite,6301,Conferimenti di capitali,VSN
+uscite,6302,Partecipazioni azionarie,VSN
+uscite,6303,Titoli di Stato,VSN
+uscite,6399,Altri titoli,VSN
+uscite,6400,Trasferimenti interni per investimenti,SP7
+uscite,6501,Rimborso di operazioni di cartolarizzazione immobiliare,SP4
+uscite,6502,Rimborso di operazioni di cartolarizzazione finanziaria,SP4
+uscite,7100,Versamenti a conti bancari di deposito,VSN
+uscite,7101,Gestioni speciali,SP4
+uscite,7102,Ritenute previdenziali e assistenziali al personale,SP6
+uscite,7103,Altre ritenute al personale per conto di terzi,SP6
+uscite,7104,Versamenti a conti bancari di deposito,SP6
+uscite,7105,Anticipazione di fondi economali,SP6
+uscite,7106,Versamenti per la costituzione di depositi a cauzione,SP6
+uscite,7111,Acquisizione di terreni,SP7
+uscite,7112,Acquisizione di fabbricati residenziali per finalita istituzionali,SP7
+uscite,7113,Acquisizione di fabbricati residenziali per altre finalita,SP7
+uscite,7114,Acquisizione di fabbricati industriali e costruzioni leggere,SP7
+uscite,7115,Acquisizione di fabbricati rurali,SP7
+uscite,7116,Acquisizione di opere destinate al culto,SP7
+uscite,7117,"Acquisizione di beni di valore culturale, storico, archeologico, ed artistico",SP7
+uscite,7118,Acquisizione di altri beni immobili,SP7
+uscite,7199,Altre partite di giro,SP6
+uscite,7200,Versamenti ai conti di tesoreria unica relativi alle gestioni stralcio e alla spesa in conto capitale,VSN
+uscite,7211,Interventi edilizi su terreni,SP7
+uscite,7212,Interventi edilizi su fabbricati residenziali per finalita istituzionali,SP7
+uscite,7213,Interventi edilizi su fabbricati residenziali per altre  finalita,SP7
+uscite,7214,Interventi edilizi su fabbricati industriali e costruzioni leggere,SP7
+uscite,7215,Interventi edilizi su fabbricati rurali,SP7
+uscite,7216,Interventi edilizi su opere destinate al culto,SP7
+uscite,7217,"Interventi edilizi su beni di valore culturale, storico, archeologico, ed artistico",SP7
+uscite,7218,Altri interventi edilizi,SP7
+uscite,7300,Depositi per spese contrattuali,VSN
+uscite,7311,Mezzi di trasporto,SP7
+uscite,7313,Mobili e arredi per locali ad uso specifico,SP7
+uscite,7315,Hardware,SP7
+uscite,7317,Macchinari e attrezzature tecnico scientifico,SP7
+uscite,7319,Materiale bibliografico,SP7
+uscite,7321,Mobili e arredi per alloggi e pertinenze,SP7
+uscite,7323,Impianti e attrezzature,SP7
+uscite,7325,Acquisizione o realizzazione software,SP7
+uscite,7327,Opere artistiche,SP7
+uscite,7329,"Acquisizione di strumenti per restauro e conservazione materiale bibliografico, artistico e museale",SP7
+uscite,7331,Altri beni materiali,SP7
+uscite,7333,Beni immateriali,SP7
+uscite,7350,Costituzione di fondi per il servizio economato in contanti,SP5
+uscite,7400,Depositi cauzionali,VSN
+uscite,7401,Concessione di crediti alle Unioni regionali,SP5
+uscite,7402,Concessione di crediti ad altre amministrazioni pubbliche,SP5
+uscite,7403,Concessione di crediti ad aziende speciali,SP5
+uscite,7404,Concessione di crediti ad altre imprese,SP5
+uscite,7405,Concessione di crediti a famiglie,SP5
+uscite,7406,Concessione di crediti a Istituzioni sociali private,SP5
+uscite,7407,Concessione di crediti a soggetti esteri,SP5
+uscite,7411,Partecipazioni in altre Amministrazioni pubbliche,SP7
+uscite,7412,Altre partecipazioni,SP7
+uscite,7413,Titoli di  Stato,SP7
+uscite,7414,Altri titoli,SP7
+uscite,7420,"Acconti a terzi (fornitori, farmacie, etc.)",VSN
+uscite,7430,Restituzione acconti e anticipazioni erogate dalla Regione/Provincia autonoma,VSN
+uscite,7450,Mandati provvisori per le spese di personale,VSN
+uscite,7460,Emissione ordini di accreditamento ai funzionari delegati,VSN
+uscite,7500,Altre operazioni finanziarie,VSN
+uscite,7511,Concessioni di crediti e anticipazioni a Regioni e Province autonome,SP7
+uscite,7512,Concessioni di crediti e anticipazioni a Province,SP7
+uscite,7513,Concessioni di crediti e anticipazioni a Citta metropolitane,SP7
+uscite,7514,Concessioni di crediti e anticipazioni a Comuni,SP7
+uscite,7515,Concessioni di crediti e anticipazioni a Unioni di comuni,SP7
+uscite,7516,Concessioni di crediti e anticipazioni a Comunita montane,SP7
+uscite,7517,Concessioni di crediti e anticipazioni a Aziende sanitarie,SP7
+uscite,7518,Concessioni di crediti e anticipazioni a Aziende ospedaliere,SP7
+uscite,7519,Concessioni di crediti e anticipazioni a Istituti di ricovero e cura a carattere scientifico pubblici,SP7
+uscite,7520,Concessioni di crediti e anticipazioni a altre Amministrazioni Pubbliche,SP7
+uscite,7523,Concessioni di crediti e anticipazioni a altri soggetti,SP7
+uscite,7524,Concessioni di crediti e anticipazioni a imprese pubbliche,SP7
+uscite,7525,Concessioni di crediti e anticipazioni a imprese private,SP7
+uscite,7526,Concessioni di crediti e anticipazioni a Aziende ospedaliere universitarie,SP7
+uscite,7527,Concessioni di crediti e anticipazioni a Istituti zooprofilattici sperimentali,SP7
+uscite,7600,VERSAMENTI A CONTI BANCARI DI DEPOSITO,SP7
+uscite,7910,Ritenute erariali,VSN
+uscite,7911,Ritenute previdenziali e assistenziali al personale,VSN
+uscite,7912,Altre ritenute al personale per conto di terzi,VSN
+uscite,8100,Rimborso anticipazioni di cassa,VSN
+uscite,8101,Ritenute erariali,SP4
+uscite,8102,Ritenute previdenziali e assistenziali al personale,SP4
+uscite,8103,Altre ritenute al personale per conto di terzi,SP4
+uscite,8104,Anticipazioni di fondi economali,SP4
+uscite,8105,Versamenti per la costituzione di depositi a cauzione,SP4
+uscite,8106,Versamenti I.V.A. all'Erario,SP4
+uscite,8107,Versamenti all'Erario di altri tributi,SP4
+uscite,8110,RIMBORSO ANTICIPAZIONI DI CASSA,SP7
+uscite,8200,Rimborso mutui e prestiti,SP5
+uscite,8201,Rimborso mutui a Cassa depositi e prestiti - gestione Tesoro,VSN
+uscite,8202,Rimborso mutui a Cassa depositi e prestiti - gestione CDP spa,VSN
+uscite,8211,Rimborso finanziamenti in euro,SP7
+uscite,8212,Rimborso finanziamenti in altre valute,SP7
+uscite,8300,Rimborso mutui e prestiti ad altri soggetti,VSN
+uscite,8311,Rimborso prestiti a Cassa Depositi e Prestiti - gestione Tesoro,SP7
+uscite,8312,Rimborso prestiti a Cassa Depositi e Prestiti - gestione Cassa Depositi e Prestiti spa,SP7
+uscite,8411,Rimborso di operazioni di cartolarizzazione immobiliare,SP7
+uscite,8412,Rimborso di operazioni di cartolarizzazione finanziaria,SP7
+uscite,8413,Rimborso prestiti a Banca Europea degli Investimenti (BEI),SP7
+uscite,8414,Rimborso prestiti ad altri - in euro,SP7
+uscite,8415,Rimborso prestiti ad altri - in altre valute,SP7
+uscite,8500,RIMBORSO PRESTITI OBBLIGAZIONARI,SP7
+uscite,8999,Altre Partite di giro,SP4
+uscite,9000,TRASFERIMENTI INTERNI DI LIQUIDITA',SP4
+uscite,9110,Ritenute erariali,SP7
+uscite,9120,Ritenute previdenziali e assistenziali al personale,SP7
+uscite,9130,Altre ritenute al personale per conto di terzi,SP7
+uscite,9140,Anticipazione di fondi economali,SP7
+uscite,9150,Restituzione depositi cauzionali,SP7
+uscite,9160,Rimborso per spese per servizi per conto di terzi,SP7
+uscite,9170,Versamenti al policlinico universitario di fondi provenienti da Regione e altri soggetti,SP7
+uscite,9180,Versamenti alla Regione - tassa regionale per il diritto allo studio,SP7
+uscite,9190,Erogazione borse di studio per conto della Regione  (artt. 8 e 21 della Legge 390 del 1991),SP7
+uscite,9200,Erogazione servizi e contributi per conto della Regione,SP7
+uscite,9210,Gestioni delegate e/o convenzionate,SP7
+uscite,9220,Altre Partite di giro,SP7
+uscite,997,OA COMMUTABILI IN QUIETANZE DI CS,STA
+uscite,998,ORDINI DI PRELEVAMENTO FONDI,STA
+uscite,999,TITOLI PROVENIENTI DA FLUSSI ESTERNI SICOGE,STA
+uscite,9995,PAGAMENTI DA REGOLARIZZARE PER UTILIZZO INCASSI VINCOLATI  (pagamenti codificati dal tesoriere),PRO
+uscite,9996,PAGAMENTI DA REGOLARIZZARE PER DESTINAZIONE DI INCASSI LIBERI AL REINTEGRO INCASSI VINCOLATI  (pagamenti codificati dal tesoriere),PRO
+uscite,9997,Pagamenti da regolarizzare per pignoramenti (pagamenti codificati dal cassiere),PRO
+uscite,9998,PAGAMENTI DA REGOLARIZZARE DERIVANTI DAL RIMBORSO DELLE ANTICIPAZIONI DI CASSA (pagamenti codificati dal tesoriere),PRO
+uscite,9999,ALTRI PAGAMENTI DA REGOLARIZZARE (pagamenti codificati dal tesoriere),PRO
