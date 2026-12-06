@@ -86,17 +86,25 @@ def anagrafiche() -> dict[str, dict]:
         w.writerow(["codice_ente_siope", "codice_istat", "comune", "codice_fiscale", "popolazione", "valido_dal", "valido_al"])
         for cod, e in sorted(enti.items()):
             w.writerow([cod, e["codice_istat"], e["comune"], e["codice_fiscale"], e["popolazione"], e["dal"], e["al"]])
-    codici = []
+    codici = {}
     for tipo, pref in (("entrate", "ANAG_CODGEST_ENTRATE"), ("uscite", "ANAG_CODGEST_USCITE")):
         for r in righe_zip(b, pref):
-            r = [x.strip() for x in r]
-            if len(r) >= 3 and r[0] in ("PRO", "COM") and r[1].isdigit():
-                codici.append([tipo, r[1], r[2], r[0]])
+            if len(r) != 5:
+                continue
+            cod, comparto, desc, dal, al = (x.strip() for x in r)
+            if not cod.isdigit() or not desc:
+                continue
+            k = (tipo, cod)
+            # preferenza al comparto dei comuni (PRO), poi alla versione più recente
+            rango = (comparto == "PRO", dal)
+            if k not in codici or rango > codici[k][0]:
+                codici[k] = (rango, desc, comparto)
+    codici = [[t, c, v[1], v[2]] for (t, c), v in codici.items()]
     if codici:
         with (DATI / "codici_gestionali.csv").open("w", newline="", encoding="utf-8") as f:
             w = csv.writer(f)
             w.writerow(["tipo", "codice_gestionale", "descrizione", "comparto"])
-            w.writerows(sorted(set(map(tuple, codici))))
+            w.writerows(sorted(codici))
     print(f"anagrafiche: {len(enti)} enti comunali, {len(codici)} codici")
     return enti
 
