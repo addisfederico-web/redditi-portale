@@ -25,6 +25,7 @@ import requests
 URL = "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_addcomirpef/download/download.php?anno={anno}"
 DATI = Path("dati") / "addizionale_irpef"
 STATO = Path("dati") / "stato_addizionale_irpef.json"
+VERSIONE = 2
 H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) dati-comuni/1.0"}
 
 
@@ -69,6 +70,8 @@ def num(v: str) -> str:
 def main() -> int:
     DATI.mkdir(parents=True, exist_ok=True)
     stato = json.loads(STATO.read_text()) if STATO.exists() else {}
+    if stato.get("versione") != VERSIONE:  # cambiato il formato di uscita: rielabora tutto
+        stato = {"versione": VERSIONE}
     ultimo = date.today().year + 1
     sintesi_cambiata = False
     for anno in range(2001, ultimo + 1):
@@ -90,6 +93,11 @@ def main() -> int:
         head = [norm(h) for h in righe[i_h]]
         corpo = [[c.strip() for c in r] + [""] * (len(head) - len(r)) for r in righe[i_h + 1:]]
         corpo = [r[:len(head)] for r in corpo if re.fullmatch(r"[A-Z]\d{3}", r[0])]
+        for j, h in enumerate(head):  # aliquote con la virgola (",8") -> punto decimale (0.8)
+            if re.fullmatch(r"aliquota(_\d+)?", h):
+                for r in corpo:
+                    x = num(r[j])
+                    r[j] = f"{float(x):g}" if re.fullmatch(r"-?\d*\.?\d+", x) else r[j]
         with out.open("w", newline="", encoding="utf-8") as f:
             w = csv.writer(f)
             w.writerow(head)
@@ -112,16 +120,15 @@ def sintesi() -> None:
             rd = csv.DictReader(f)
             for r in rd:
                 aliq = []
-                for k, v in r.items():
-                    if k and k.startswith("aliquota") and not k.endswith("descrizione") and "fascia" not in k:
-                        x = num(v)
-                        try:
-                            aliq.append(float(x))
-                        except ValueError:
-                            pass
-                esenz = next((num(v) for k, v in r.items() if k and "esenzione" in k and "importo" in k), "")
-                if not esenz:
-                    esenz = next((num(v) for k, v in r.items() if k and "esenzione" in k and num(v).replace(".", "").isdigit()), "")
+                for k in [k for k in r if k and re.fullmatch(r"aliquota(_\d+)?", k)]:
+                    fascia = (r.get(k.replace("aliquota", "fascia")) or "").lower()
+                    if "esenzione" in fascia or "esent" in fascia:
+                        continue  # riga che descrive la soglia di esenzione, non un'aliquota
+                    try:
+                        aliq.append(float(num(r[k])))
+                    except ValueError:
+                        pass
+                esenz = num(r.get("importo_esente", ""))
                 cod = r.get("codice_catastale") or next(iter(r.values()))
                 righe.append([anno, cod, r.get("comune", ""), r.get("pr", r.get("provincia", "")),
                               f"{min(aliq):g}" if aliq else "", f"{max(aliq):g}" if aliq else "",
