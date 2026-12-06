@@ -1,0 +1,122 @@
+{
+ "entrate_2017": {
+  "sha256": "737a372d9312275e96ce8a84dffab04902d036e6d4f96489555277ed1f0435f0",
+  "righe": 359558,
+  "comuni": 7890,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2017": {
+  "sha256": "de685036d66fdef8d03a45eb95cd53b4d0c44d9e489188419b62570a8727f986",
+  "righe": 687160,
+  "comuni": 7890,
+  "aggiornato": "2026-12-06"
+ },
+ "entrate_2018": {
+  "sha256": "86e6d62e91596e75c140eeb9ab06a3210bb27c0075552ecac1ed6595fefd21cb",
+  "righe": 360540,
+  "comuni": 7892,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2018": {
+  "sha256": "382d5e6063227dc4d02f21eeaa614032fc31dde2de7033e84f5d99567a0c8c97",
+  "righe": 695933,
+  "comuni": 7892,
+  "aggiornato": "2026-12-06"
+ },
+ "entrate_2019": {
+  "sha256": "e76e28c0dc251300fc7ba1188077d061bbe7592d9d90948d88227f6b977e7fab",
+  "righe": 372481,
+  "comuni": 7892,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2019": {
+  "sha256": "0c697615cdca25cd412f40b64acce337cb72996c6c5685c1cf8cf0808957127e",
+  "righe": 698438,
+  "comuni": 7892,
+  "aggiornato": "2026-12-06"
+ },
+ "entrate_2020": {
+  "sha256": "6b868a6b7a2847b861a8565a3befdaa79fda24b3f2ff2b80791beeccf9632bb1",
+  "righe": 373969,
+  "comuni": 7892,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2020": {
+  "sha256": "b20bc4dede873c94b1b5af88e39356a6d0496f81478d4bd2185fcf5f3e2d1385",
+  "righe": 697064,
+  "comuni": 7892,
+  "aggiornato": "2026-12-06"
+ },
+ "entrate_2021": {
+  "sha256": "359710cb9170dad44d89bdd980f6a6bee217e76b5923c38b0cff318c5308110b",
+  "righe": 369226,
+  "comuni": 7892,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2021": {
+  "sha256": "9861b32dfafd85991b11add3dd1ecf6dc320511cb12a8a97e1ae220a6225f2ef",
+  "righe": 703564,
+  "comuni": 7892,
+  "aggiornato": "2026-12-06"
+ },
+ "entrate_2022": {
+  "sha256": "e33f01db3e3d5e50ac24731250302293325423c4702ddbab42424869e3d37154",
+  "righe": 365716,
+  "comuni": 7893,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2022": {
+  "sha256": "ba5ca033f2836e819b95a55eac87c753e96b932c6491dd0a07d4ad81c08ee4f4",
+  "righe": 715278,
+  "comuni": 7893,
+  "aggiornato": "2026-12-06"
+ },
+ "entrate_2023": {
+  "sha256": "66d9b7ce8b9acc244651fa25c9e4a93c66ebfe255e62c6ad5b9495fb3e40b11f",
+  "righe": 354018,
+  "comuni": 7516,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2023": {
+  "sha256": "b0eb1573aeecd8f1ef775e066f4f783abe4b1575f4dbda0b4bc294260ad25462",
+  "righe": 679408,
+  "comuni": 7516,
+  "aggiornato": "2026-12-06"
+ },
+ "entrate_2024": {
+  "sha256": "0311773929f33db27eb06d386c33c15537de287366aa0972c4733a08f9f6484e",
+  "righe": 372842,
+  "comuni": 7893,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2024": {
+  "sha256": "d0b6f3265b7662550753eedb3b62dcdc8222ee6d55abccd45e1ad5b3e2911169",
+  "righe": 729013,
+  "comuni": 7893,
+  "aggiornato": "2026-12-06"
+ },
+ "entrate_2025": {
+  "sha256": "01117c1ff8eaa5fb83405b52d6e9d4eb1f60152dffbc4ae60236fc8fd249ae4a",
+  "righe": 373495,
+  "comuni": 7893,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2025": {
+  "sha256": "3ff5b9f39d62ce0ffa7aa99fb24972b9ab17a9e5accd2e408cdadaa1a343e92b",
+  "righe": 732597,
+  "comuni": 7893,
+  "aggiornato": "2026-12-06"
+ },
+ "entrate_2026": {
+  "sha256": "91efce007a93438f85c045223bae72fe0eab006f5bce101f62c2a81c8fc9de85",
+  "righe": 350526,
+  "comuni": 7893,
+  "aggiornato": "2026-12-06"
+ },
+ "uscite_2026": {
+  "sha256": "482c02367ca1df3e0a1b553b4003e6ac06b2c47ad399f2e25bf945c76170122e",
+  "righe": 720604,
+  "comuni": 7893,
+  "aggiornato": "2026-12-06"
+ }
+}
