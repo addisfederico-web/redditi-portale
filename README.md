@@ -15,3 +15,12 @@ Colonne aggiunte: `reddito_imponibile_medio` (ammontare / frequenza), `reddito_c
 ## Aggiornamento
 
 Ogni mese il giorno 7: scarica gli anni d'imposta nuovi e ricontrolla gli ultimi due (il MEF a volte ripubblica i file corretti). Fonte: MEF - Dipartimento delle Finanze, licenza CC-BY 4.0.
+
+## Addizionale comunale IRPEF
+
+| File | Contenuto |
+|---|---|
+| `dati/addizionale_irpef/addizionale_irpef_<anno>.csv` | Per ogni comune (codice catastale): delibera, sistema di imposizione (aliquota unica o per scaglioni), aliquote, soglia ed eventuali esenzioni. Dal 2001 all'anno successivo a quello in corso |
+| `dati/addizionale_irpef/aliquote_sintesi.csv` | Una riga per comune e anno: aliquota minima e massima, progressiva sì/no, soglia di esenzione |
+
+Fonte: MEF - Dipartimento delle Finanze. Aggiornamento settimanale (workflow `addizionale_irpef.yml`): gli ultimi anni vengono ricontrollati a ogni esecuzione.
