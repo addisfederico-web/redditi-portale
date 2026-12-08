@@ -1026,7 +1026,7 @@
   "aggiornato": "2026-12-06"
  },
  "2026": {
-  "sha256": "a945b7efd3d3b8997e373c1cdc91155800899ac62c9fcbf24de292d0185138ef",
+  "sha256": "4dacc602c82427bbb2484259301f7faf93f6adaefc86c31363965750421b37f2",
   "comuni": 7897,
   "colonne": [
    "codice_catastale",
@@ -1064,6 +1064,6 @@
    "flag_nuova",
    "importo_esente"
   ],
-  "aggiornato": "2026-12-06"
+  "aggiornato": "2026-12-08"
  }
 }
